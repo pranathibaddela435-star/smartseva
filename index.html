@@ -1,4 +1,4 @@
-<!DOCTYPE html>|
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -18,6 +18,20 @@ header{background:linear-gradient(115deg,#102f5c,#1769aa);color:white;padding:18
 .panel{display:none;margin-top:20px;background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 28px #1a36500c}.panel.show{display:block}.panel-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.panel h3{margin:0 0 6px}.close{border:1px solid var(--line);background:white;border-radius:9px;padding:7px 11px;cursor:pointer}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}.field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;border:1px solid #cbd7e4;border-radius:10px;padding:11px;font:inherit;background:white}.field textarea{min-height:120px;resize:vertical}.field.full{grid-column:1/-1}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.btn.secondary{background:#eaf1f8;color:#244563}.result{margin-top:17px;padding:14px 16px;border-radius:12px;background:#eaf7f4;border:1px solid #b9e5da;color:#14594f;font-weight:700;display:none;white-space:pre-wrap}.result.show{display:block}.swp-planner{display:none;margin-top:16px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#fbfdff}.swp-planner.show{display:block}.swp-planner h4{margin:0 0 8px;font-size:1.05rem}.swp-metric{background:#eaf7f4;border:1px solid #b9e5da;color:#14594f;border-radius:11px;padding:12px;margin:10px 0;font-weight:750}.swp-chart{width:100%;height:auto;display:block;margin-top:8px}.swp-legend{font-size:.82rem;color:var(--muted);margin-top:4px}.note{font-size:.86rem;color:var(--muted);margin-top:12px}.info-list{padding-left:20px;color:#46576c}.info-list li{margin:7px 0}.links a{color:#1265a8;font-weight:650}.notice{background:#fff8e8;border:1px solid #f3dfad;color:#74551a;border-radius:13px;padding:14px 16px;font-size:.9rem}
 footer{background:#102f5c;color:#dce9f7;margin-top:42px;padding:34px 5%}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.foot a{color:#c6e7ff}.small{font-size:.84rem;color:#afc5dc;max-width:700px}
 
+.ai-shell{margin-top:16px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#f8fbff}
+.ai-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 15px;background:#eaf3fc}
+.ai-top strong{color:#123b70}.ai-status{font-size:.78rem;color:#64748b}
+.ai-messages{height:360px;overflow-y:auto;padding:15px;display:flex;flex-direction:column;gap:12px}
+.ai-msg{max-width:88%;padding:11px 13px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.94rem}
+.ai-msg.bot{align-self:flex-start;background:white;border:1px solid var(--line);color:var(--ink)}
+.ai-msg.user{align-self:flex-end;background:#dff4ef;color:#124f48}
+.ai-compose{display:flex;gap:9px;padding:12px;background:white;border-top:1px solid var(--line)}
+.ai-compose textarea{flex:1;min-width:0;min-height:48px;max-height:130px;resize:vertical;border:1px solid #cbd7e4;border-radius:11px;padding:11px;font:inherit}
+.ai-compose button{align-self:stretch}
+.ai-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:0 13px 12px;background:white}
+.ai-controls select{border:1px solid #cbd7e4;border-radius:9px;padding:8px;background:white}
+.ai-controls .note{margin:0}
+@media(max-width:560px){.ai-messages{height:55vh;min-height:280px}.ai-msg{max-width:94%}.ai-compose{align-items:stretch}.ai-compose .btn{padding:10px 13px}}
 .hidden{display:none!important}
 .tool-card{position:relative}.chev{position:absolute;top:16px;right:16px;width:28px;height:28px;border-radius:50%;background:#eaf3fc;color:#1769aa;display:grid;place-items:center;font-size:.85rem;transition:transform .2s,background .2s}
 .tool-card.open{border-color:#8bd5c9;box-shadow:0 12px 26px #0d948822}.tool-card.open .chev{transform:rotate(180deg);background:var(--teal);color:#fff}
@@ -32,51 +46,6 @@ footer{background:#102f5c;color:#dce9f7;margin-top:42px;padding:34px 5%}.foot{ma
 .resume{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;white-space:normal}.resume h1{margin:0;font-size:1.5rem}.resume h5{margin:16px 0 4px;color:#123b70;border-bottom:1px solid var(--line);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}.resume p,.resume li{margin:3px 0;font-size:.92rem}
 .drop{border:2px dashed #b9d6ed;border-radius:12px;padding:16px;background:#f8fbff}.flist{list-style:none;padding:0;margin:10px 0}.flist li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:7px 10px;background:#fff;border:1px solid var(--line);border-radius:9px;margin-bottom:6px;font-size:.88rem}.flist button{border:0;background:#eaf1f8;border-radius:7px;padding:3px 8px;cursor:pointer}
 @media(max-width:560px){.cmp{grid-template-columns:1fr}}
-
-/* Modern visual refresh */
-:root{--navy:#102a56;--blue:#2563eb;--teal:#0f9f91;--bg:#f2f6fc;--line:#dce6f2}
-body{background:radial-gradient(ellipse at top left,#e4edff 0,transparent 42%),linear-gradient(180deg,#f5f8ff,#eef4fa);}
-header{background:linear-gradient(120deg,#0b1d3a 0%,#173f78 55%,#245da5 100%);box-shadow:0 8px 28px #0b1d3a22}
-.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#0b1d3a 0%,#173f78 48%,#2867b4 100%);padding-top:64px;padding-bottom:70px}
-.hero:before{content:"";position:absolute;width:430px;height:430px;border-radius:50%;right:-110px;top:-170px;background:radial-gradient(circle,#6ee7d733,transparent 68%);pointer-events:none}
-.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;right:18%;bottom:-220px;border:1px solid #ffffff18;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff06;pointer-events:none}
-.hero h1{font-size:clamp(2.35rem,6vw,4.15rem);font-weight:900;letter-spacing:-1.5px;text-shadow:0 4px 24px #06152a55}
-.hero h1 span{color:#79f0d7}
-.hero p{font-size:1.12rem;line-height:1.75}
-.searchbox{position:relative;z-index:1;border-radius:18px;padding:7px;box-shadow:0 18px 45px #06152a55}
-.searchbox input{padding:15px 17px}.searchbox button{background:linear-gradient(135deg,#0f9f91,#12b7a4);border-radius:12px;padding:13px 21px}
-.wrap{padding-top:42px;padding-bottom:42px}.section-head h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:850;letter-spacing:-.4px}
-.category-card{min-height:190px;border-radius:22px;padding:24px;background:linear-gradient(145deg,#fff,#f9fbff);box-shadow:0 8px 24px #16365c0d;transition:transform .22s,box-shadow .22s,border-color .22s}
-.category-card:hover{transform:translateY(-7px);box-shadow:0 18px 36px #16365c1b;border-color:#a9c9ed}
-.category-card .icon{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#e5efff,#e3faf4);font-size:1.55rem}
-.category-card h3{font-size:1.13rem;font-weight:800}.category-card .tag{margin-top:16px;background:#e8f7f4;color:#08776c}
-.card{border-radius:19px}.btn{background:linear-gradient(135deg,#087e78,#10a99b)}
-@media(max-width:560px){.hero{padding:42px 5% 48px}.hero h1{letter-spacing:-.7px}.category-card{min-height:auto;padding:20px}.wrap{padding-top:28px}}
-
-/* SMARTSEVA VISUAL REDESIGN v2 */
-:root{--navy:#071b3a;--blue:#2563eb;--teal:#06b6a4;--ink:#14213d;--muted:#62718a;--bg:#eef3fb;--line:#dce6f4;--gold:#fbbf24}
-body{background:radial-gradient(ellipse at 10% 0%,#dcecff 0,transparent 38%),linear-gradient(180deg,#f4f7ff,#edf4fb 65%,#f8fbff);color:#14213d}
-header{background:linear-gradient(120deg,#07152f,#123e78 58%,#087e91);padding-top:22px;padding-bottom:22px;box-shadow:0 8px 25px #071b3a30}
-.top{gap:20px}.top h2,.logo{font-weight:900;letter-spacing:.4px;text-shadow:0 2px 12px #0003}
-.hero{background:linear-gradient(125deg,#07152f 0%,#123c76 48%,#087f91 100%);padding-top:78px;padding-bottom:82px;border-radius:0 0 36px 36px;box-shadow:0 18px 40px #123b702b}
-.hero:before{width:520px;height:520px;right:-100px;top:-200px;background:radial-gradient(circle,#7af5d966,transparent 67%)}
-.hero:after{width:380px;height:380px;right:15%;bottom:-260px;border:1px solid #ffffff30;box-shadow:0 0 0 45px #ffffff0c,0 0 0 90px #ffffff08}
-.hero h1{font-size:clamp(2.6rem,7vw,4.7rem);font-weight:950;line-height:1.06;letter-spacing:-2px;color:#fff;text-shadow:0 5px 25px #0005;max-width:850px}
-.hero h1 span{background:linear-gradient(90deg,#72f5d9,#a5e5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:#e4f4ff;font-size:1.18rem;max-width:720px}
-.searchbox{max-width:720px;border-radius:20px;padding:8px;background:#fff;box-shadow:0 18px 45px #00142c70;border:1px solid #ffffff80}
-.searchbox input{padding:16px 18px;font-size:1.05rem}.searchbox button{background:linear-gradient(135deg,#0ba99b,#087e91);border-radius:14px;padding:14px 23px}
-.wrap{max-width:1240px;padding-top:44px;padding-bottom:55px}
-.category-grid{gap:22px}
-.category-card{min-height:205px;border:1px solid #d9e7f7;border-radius:24px;padding:27px;background:linear-gradient(145deg,#fff 0%,#f1f7ff 100%);box-shadow:0 10px 28px #173b6514;position:relative;overflow:hidden}
-.category-card:after{content:"";position:absolute;width:110px;height:110px;right:-35px;bottom:-40px;border-radius:50%;background:linear-gradient(135deg,#d8f5f0aa,#dceaffaa);pointer-events:none}
-.category-card:hover{transform:translateY(-8px) scale(1.015);box-shadow:0 22px 40px #173b6526;border-color:#8bbce8;background:#fff}
-.category-card .icon{width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#dbeafe,#d1fae5);font-size:1.75rem;box-shadow:0 5px 14px #174c7c12}
-.category-card h3{font-size:1.2rem;font-weight:850;color:#102d55;margin-bottom:8px}.category-card p{color:#526680;line-height:1.6}.category-card .tag{background:#dff8f2;color:#087b70;font-weight:800;padding:6px 12px}
-.panel,.card{border-radius:20px;box-shadow:0 8px 24px #16365c0b}
-footer{background:linear-gradient(120deg,#07152f,#123e78);color:#d9eaff}
-@media(max-width:850px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.hero{padding:45px 5% 54px;border-radius:0 0 24px 24px}.hero h1{font-size:2.45rem;letter-spacing:-1px}.hero p{font-size:1rem}.searchbox{flex-direction:column}.searchbox button{width:100%}.category-grid{grid-template-columns:1fr;gap:15px}.category-card{min-height:unset;padding:22px}.wrap{padding-top:28px}}
 </style>
 </head>
 <body>
@@ -148,7 +117,7 @@ const categoryInfo={
  money:{title:"💰 Money & Finance",desc:"Choose a finance calculator or helper.",tools:["emi","sip","lumpsum","stepup","swp","gst","fd","rd","compound","tax","budget"] ,extras:[]},
  student:{title:"🎓 Student Corner",desc:"Student calculators and study support.",tools:["cgpa","scholarship","marks","attendance"] ,extras:[]},
  jobs:{title:"💼 Jobs & Careers",desc:"Career resources and job support.",tools:["govjobs","privjobs","resume","career"],extras:[]},
- documents:{title:"📄 Document Tools",desc:"Helpful writing and document utilities.",tools:["letter","pdftools","img2pdf"] ,extras:[]},
+ documents:{title:"📄 Document Tools",desc:"Helpful writing and document utilities.",tools:["letter","textpdf","pdfmerge","pdftools","img2pdf"] ,extras:[]},
  government:{title:"🏛️ Government Services",desc:"Guidance and links to official services.",tools:["scholarship","aadhaar","pan","passport","schemes"],extras:[]},
  daily:{title:"🛠️ Daily Life Tools",desc:"Everyday calculators and useful tools.",tools:["age","percentage","fuel","unit","datecalc","discount"],extras:[]},
  farmers:{title:"🌾 Farmers Corner",desc:"Farm-related tools and information.",tools:["crops","weather","farmschemes","unit"] ,extras:[]},
@@ -170,7 +139,7 @@ const extraInfo={
  "Weather & Farming Help":{desc:"Official weather forecasts and warnings.",links:[["India Meteorological Department","https://mausam.imd.gov.in/"]]},
  "Government Farmer Schemes":{desc:"Check official farmer schemes such as PM-KISAN.",links:[["PM-KISAN","https://pmkisan.gov.in/"],["myScheme","https://www.myscheme.gov.in/"]]}
 };
-const toolIcons={emi:"🏦",sip:"📈",lumpsum:"💎",stepup:"📊",swp:"💸",gst:"🧾",cgpa:"🎓",scholarship:"📚",letter:"✍️",age:"🎂",percentage:"％",fuel:"⛽",fd:"🏧",rd:"🗓️",compound:"🔁",budget:"👛",marks:"📝",attendance:"✅",unit:"📏",datecalc:"📅",discount:"🏷️"};
+const toolIcons={emi:"🏦",sip:"📈",lumpsum:"💎",stepup:"📊",swp:"💸",gst:"🧾",cgpa:"🎓",scholarship:"📚",letter:"✍️",textpdf:"📝",pdfmerge:"📚",age:"🎂",percentage:"％",fuel:"⛽",fd:"🏧",rd:"🗓️",compound:"🔁",budget:"👛",marks:"📝",attendance:"✅",unit:"📏",datecalc:"📅",discount:"🏷️"};
 const toolKeywords={emi:"loan emi interest bank home car repayment",sip:"sip mutual fund monthly investment",lumpsum:"lump sum one time investment fd future value",stepup:"step up sip increase investment",swp:"swp withdrawal pension retirement income",gst:"gst tax price bill",cgpa:"cgpa percentage marks grade university",scholarship:"scholarship student portal nsp aid",letter:"letter application complaint leave formal document",age:"age birthday date of birth",percentage:"percentage percent marks ratio",fuel:"fuel petrol diesel trip mileage cost",fd:"fd fixed deposit bank maturity interest",rd:"rd recurring deposit monthly bank maturity",compound:"compound interest amount growth",budget:"budget planner income expenses savings 50 30 20",marks:"marks total percentage subjects exam",attendance:"attendance classes present percentage 75 bunk",unit:"unit converter length weight area acre hectare temperature litre",datecalc:"date difference days between dates calculator",discount:"discount sale offer price percent off"};
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function toolCard(type){const t=titles[type];return `<article class="card tool-card" tabindex="0" role="button" data-keywords="${esc(toolKeywords[type]||"")}" onclick="openTool('${type}',this)" onkeydown="if(event.key==='Enter')openTool('${type}',this)" aria-expanded="false"><span class="chev" aria-hidden="true">▾</span><div class="icon">${toolIcons[type]||"🛠️"}</div><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><span class="tag">Free tool</span></article>`}
@@ -233,6 +202,8 @@ age:["Age Calculator","Choose your date of birth."],
 percentage:["Percentage Calculator","Find what percentage one number is of another."],
 fuel:["Fuel Cost Calculator","Estimate trip fuel expenses using distance, mileage and fuel price."],
 letter:["Formal Letter Generator","Fill in the details to create a draft you can copy and edit."],
+textpdf:["Text to PDF","Type or paste text and download it as a PDF."],
+pdfmerge:["PDF Merge","Combine multiple PDF files into one PDF."],
 scholarship:["Scholarship Help","Use official portals and verify eligibility and deadlines before applying."]
 };
 const resultBox='<div id="result" class="result"></div>';
@@ -496,6 +467,14 @@ T2.weather=async()=>{const name=$("wxCity").value.trim();if(!name)return out2("�
 reg("weather",{icon:"⛅",title:"Weather & Farming Help",desc:"7-day forecast for your town with simple farming tips for each day.",kw:"weather rain forecast temperature farming irrigation spraying",
  html:`<div class="fields"><div class="field full"><label>Your town or city</label><input id="wxCity" placeholder="e.g. Guntur" onkeydown="if(event.key==='Enter')T2.weather()"></div></div>${btn("T2.weather()","Get forecast")}${OUT}`});
 
+/* ---------- Text to PDF ---------- */
+reg("textpdf",{icon:"📝",title:"Text to PDF",desc:"Type or paste text and save it as a PDF file.",kw:"text pdf convert document notes write export",
+ html:`<div class="fields"><div class="field full"><label>Document title</label><input id="txtPdfTitle" placeholder="My Document"></div><div class="field full"><label>Text to convert</label><textarea id="txtPdfBody" style="min-height:220px" placeholder="Type or paste your text here..."></textarea></div></div><div class="actions"><button class="btn" onclick="T2.textToPdf()">Download PDF</button></div>${OUT}<p class="note">Your text stays in your browser. This tool creates a simple text PDF.</p>`});
+T2.textToPdf=async()=>{const body=$("txtPdfBody").value.trim(),title=$("txtPdfTitle").value.trim()||"My Document";if(!body)return busy("Enter some text first.");busy("Creating PDF…");try{await loadPdfLib();const {PDFDocument,StandardFonts,rgb}=PDFLib,doc=await PDFDocument.create(),font=await doc.embedFont(StandardFonts.Helvetica),pages=[];let page=doc.addPage(),y=page.getHeight()-55;pages.push(page);page.drawText(title.slice(0,100),{x:50,y,size:18,font,color:rgb(.05,.2,.4)});y-=35;for(const paragraph of body.split("\n")){const words=paragraph.split(/\s+/);let line="";for(const word of words){const test=line?line+" "+word:word;if(font.widthOfTextAtSize(test,11)>page.getWidth()-100){if(y<50){page=doc.addPage();pages.push(page);y=page.getHeight()-50;}page.drawText(line,{x:50,y,size:11,font});y-=17;line=word;}else line=test;}if(y<50){page=doc.addPage();pages.push(page);y=page.getHeight()-50;}if(line){page.drawText(line,{x:50,y,size:11,font});y-=20;}}const bytes=await doc.save();dl(bytes,"text-document.pdf");out2(`<div class="swp-metric">PDF created (${pages.length} page${pages.length===1?"":"s"}). Download started.</div>`)}catch(e){busy("⚠️ "+esc(e.message||"Could not create PDF."))}};
+
+reg("pdfmerge",{icon:"📚",title:"PDF Merge",desc:"Select two or more PDFs and combine them into one file.",kw:"pdf merge combine join multiple files",
+ html:`<div class="drop"><label><strong>Select PDF files (2 or more)</strong></label><br><input id="mergeOnlyFiles" type="file" accept="application/pdf" multiple></div><div class="actions"><button class="btn" onclick="T2.mergeOnly()">Merge PDFs and download</button></div>${OUT}<p class="note">Files are processed in your browser and are not uploaded. Password-protected PDFs may not work.</p>`});
+T2.mergeOnly=async()=>{const a=$("mergeOnlyFiles").files;if(!a||a.length<2)return busy("Choose at least two PDF files.");busy("Merging PDFs…");try{await loadPdfLib();const {PDFDocument}=PDFLib,m=await PDFDocument.create();for(const f of a){const d=await PDFDocument.load(await f.arrayBuffer());const pages=await m.copyPages(d,d.getPageIndices());pages.forEach(p=>m.addPage(p));}const bytes=await m.save();dl(bytes,"merged.pdf");out2(`<div class="swp-metric">Merged ${a.length} PDF files into one (${m.getPageCount()} pages). Download started.</div>`)}catch(e){busy("⚠️ "+esc(e.message||"Could not merge PDFs."))}};
 /* ---------- PDF tools & Image to PDF (all in the browser, using pdf-lib) ---------- */
 let pdfLibP=null;
 const loadPdfLib=()=>window.PDFLib?Promise.resolve():(pdfLibP||(pdfLibP=new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js";s.onload=ok;s.onerror=()=>{pdfLibP=null;no(new Error("Could not load the PDF library. Check your internet connection."))};document.head.appendChild(s)})));
@@ -532,9 +511,8 @@ reg("img2pdf",{icon:"🖼️",title:"Image to PDF",desc:"Turn photos and scans (
  html:`<div class="drop"><label><strong>Choose images</strong></label><br><input type="file" accept="image/*" multiple onchange="T2.add('img',this)"><ul class="flist" id="imgList"></ul></div><div class="fields"><div class="field"><label>Page size</label>${sel("ipSize",[["a4","A4 page (image fitted)"],["fit","Same size as each image"]])}</div><div class="field"><label>Add a margin?</label>${sel("ipMargin",[["yes","Yes"],["no","No"]])}</div></div>${btn("T2.img2pdf()","Create PDF")}${OUT}<p class="note">Order follows the list above (use ↑ ↓). Nothing is uploaded.</p>`,
  init:()=>{T2.files.img=[]}});
 
-/* SmartSeva India: AI tools removed; category tools remain independent. */
+/* alias hint for subtopics that open the AI chat is handled by the main script */
 
 </script>
 </body>
 </html>
-
