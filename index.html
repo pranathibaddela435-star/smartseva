@@ -1,1 +1,540 @@
+<!DOCTYPE html>|
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SmartSeva India offers free everyday calculators, student tools, document guidance and trusted public-service links in one simple place.">
+<meta name="theme-color" content="#123b70">
+<meta name="google-site-verification" content="aH1oi7LHtfAdyhb-LcxPL5e8Ynp_-VtR8EkEVICr3k8" />
+<title>SmartSeva India | Everyday Digital Help</title>
+<style>
+:root{--navy:#123b70;--blue:#1769aa;--teal:#0d9488;--ink:#17243a;--muted:#64748b;--bg:#f4f7fb;--line:#e3eaf2;--white:#fff;--gold:#f5b942}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55}
+header{background:linear-gradient(115deg,#102f5c,#1769aa);color:white;padding:18px max(5%,calc((100% - 1180px)/2));}
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.brand{font-size:1.25rem;font-weight:850;letter-spacing:.2px}.brand span{color:#9ce6dc}.nav{display:flex;gap:18px;flex-wrap:wrap}.nav a{color:#e8f3ff;text-decoration:none;font-size:.94rem}.nav a:hover{text-decoration:underline}
+.hero{max-width:none;margin:0 auto;padding:52px max(5%,calc((100% - 1180px)/2)) 58px;color:white;background:linear-gradient(115deg,#102f5c,#1769aa)}.eyebrow{color:#a9eee2;font-weight:700;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase}.hero h1{font-size:clamp(2rem,5vw,3.55rem);line-height:1.12;max-width:760px;margin:12px 0}.hero p{color:#e0edfa;max-width:680px;font-size:1.08rem}.searchbox{display:flex;max-width:650px;margin-top:25px;background:white;padding:6px;border-radius:14px;box-shadow:0 12px 32px #071b3c44}.searchbox input{flex:1;min-width:0;border:0;outline:0;padding:13px 14px;font-size:1rem;border-radius:10px}.searchbox button,.btn{border:0;border-radius:10px;background:var(--teal);color:white;padding:12px 18px;font-weight:750;cursor:pointer}.searchbox button:hover,.btn:hover{filter:brightness(.94)}
+.wrap{max-width:1180px;margin:auto;padding:34px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}.section-head h2{margin:0;font-size:1.65rem}.section-head p{margin:4px 0 0;color:var(--muted)}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 22px}.chip{border:1px solid var(--line);background:white;border-radius:999px;padding:8px 13px;color:#35506e;cursor:pointer}.chip.active{background:#e5f5f2;border-color:#8bd5c9;color:#08685f;font-weight:700}
+.category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.category-card{min-height:170px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:0 4px 14px #1a36500a}.tool-card{cursor:pointer;transition:.18s}.tool-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px #1a365018;border-color:#b9d6ed}.icon{width:43px;height:43px;border-radius:13px;background:#eaf3fc;display:grid;place-items:center;font-size:1.35rem;margin-bottom:12px}.card h3{margin:0 0 6px;font-size:1.06rem}.card p{margin:0;color:var(--muted);font-size:.92rem}.tag{display:inline-block;margin-top:13px;color:#08776c;background:#e7f7f4;padding:4px 9px;border-radius:999px;font-size:.75rem;font-weight:700}
+.panel{display:none;margin-top:20px;background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 28px #1a36500c}.panel.show{display:block}.panel-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.panel h3{margin:0 0 6px}.close{border:1px solid var(--line);background:white;border-radius:9px;padding:7px 11px;cursor:pointer}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}.field label{display:block;font-size:.88rem;font-weight:700;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;border:1px solid #cbd7e4;border-radius:10px;padding:11px;font:inherit;background:white}.field textarea{min-height:120px;resize:vertical}.field.full{grid-column:1/-1}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.btn.secondary{background:#eaf1f8;color:#244563}.result{margin-top:17px;padding:14px 16px;border-radius:12px;background:#eaf7f4;border:1px solid #b9e5da;color:#14594f;font-weight:700;display:none;white-space:pre-wrap}.result.show{display:block}.swp-planner{display:none;margin-top:16px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#fbfdff}.swp-planner.show{display:block}.swp-planner h4{margin:0 0 8px;font-size:1.05rem}.swp-metric{background:#eaf7f4;border:1px solid #b9e5da;color:#14594f;border-radius:11px;padding:12px;margin:10px 0;font-weight:750}.swp-chart{width:100%;height:auto;display:block;margin-top:8px}.swp-legend{font-size:.82rem;color:var(--muted);margin-top:4px}.note{font-size:.86rem;color:var(--muted);margin-top:12px}.info-list{padding-left:20px;color:#46576c}.info-list li{margin:7px 0}.links a{color:#1265a8;font-weight:650}.notice{background:#fff8e8;border:1px solid #f3dfad;color:#74551a;border-radius:13px;padding:14px 16px;font-size:.9rem}
+footer{background:#102f5c;color:#dce9f7;margin-top:42px;padding:34px 5%}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.foot a{color:#c6e7ff}.small{font-size:.84rem;color:#afc5dc;max-width:700px}
+
+.hidden{display:none!important}
+.tool-card{position:relative}.chev{position:absolute;top:16px;right:16px;width:28px;height:28px;border-radius:50%;background:#eaf3fc;color:#1769aa;display:grid;place-items:center;font-size:.85rem;transition:transform .2s,background .2s}
+.tool-card.open{border-color:#8bd5c9;box-shadow:0 12px 26px #0d948822}.tool-card.open .chev{transform:rotate(180deg);background:var(--teal);color:#fff}
+#categoryTools .panel{grid-column:1/-1;margin-top:0;border-color:#8bd5c9;border-top:3px solid var(--teal);animation:drop .22s ease-out}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.category-grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.hero{padding-top:38px}.nav{gap:12px}.wrap{padding-top:26px}.card{padding:17px}}
+.rich{margin-top:16px}.rich:empty{display:none}.tbl{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:8px}.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}.tbl th{color:#35506e;background:#f1f6fb}
+.pill{display:inline-block;background:#e5f5f2;color:#08685f;border-radius:999px;padding:2px 9px;font-size:.75rem;font-weight:700;margin:0 4px 4px 0}
+.item{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;background:#fff}.item h4{margin:0 0 4px;font-size:1rem}.item p{margin:2px 0;color:#46576c;font-size:.9rem}
+.steps{padding-left:20px}.steps li{margin:6px 0}.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cmp .box{background:#f4f9fc;border:1px solid var(--line);border-radius:12px;padding:12px}.cmp .box.win{background:#eaf7f4;border-color:#8bd5c9}
+.resume{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;white-space:normal}.resume h1{margin:0;font-size:1.5rem}.resume h5{margin:16px 0 4px;color:#123b70;border-bottom:1px solid var(--line);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}.resume p,.resume li{margin:3px 0;font-size:.92rem}
+.drop{border:2px dashed #b9d6ed;border-radius:12px;padding:16px;background:#f8fbff}.flist{list-style:none;padding:0;margin:10px 0}.flist li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:7px 10px;background:#fff;border:1px solid var(--line);border-radius:9px;margin-bottom:6px;font-size:.88rem}.flist button{border:0;background:#eaf1f8;border-radius:7px;padding:3px 8px;cursor:pointer}
+@media(max-width:560px){.cmp{grid-template-columns:1fr}}
+
+/* Modern visual refresh */
+:root{--navy:#102a56;--blue:#2563eb;--teal:#0f9f91;--bg:#f2f6fc;--line:#dce6f2}
+body{background:radial-gradient(ellipse at top left,#e4edff 0,transparent 42%),linear-gradient(180deg,#f5f8ff,#eef4fa);}
+header{background:linear-gradient(120deg,#0b1d3a 0%,#173f78 55%,#245da5 100%);box-shadow:0 8px 28px #0b1d3a22}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#0b1d3a 0%,#173f78 48%,#2867b4 100%);padding-top:64px;padding-bottom:70px}
+.hero:before{content:"";position:absolute;width:430px;height:430px;border-radius:50%;right:-110px;top:-170px;background:radial-gradient(circle,#6ee7d733,transparent 68%);pointer-events:none}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;right:18%;bottom:-220px;border:1px solid #ffffff18;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff06;pointer-events:none}
+.hero h1{font-size:clamp(2.35rem,6vw,4.15rem);font-weight:900;letter-spacing:-1.5px;text-shadow:0 4px 24px #06152a55}
+.hero h1 span{color:#79f0d7}
+.hero p{font-size:1.12rem;line-height:1.75}
+.searchbox{position:relative;z-index:1;border-radius:18px;padding:7px;box-shadow:0 18px 45px #06152a55}
+.searchbox input{padding:15px 17px}.searchbox button{background:linear-gradient(135deg,#0f9f91,#12b7a4);border-radius:12px;padding:13px 21px}
+.wrap{padding-top:42px;padding-bottom:42px}.section-head h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:850;letter-spacing:-.4px}
+.category-card{min-height:190px;border-radius:22px;padding:24px;background:linear-gradient(145deg,#fff,#f9fbff);box-shadow:0 8px 24px #16365c0d;transition:transform .22s,box-shadow .22s,border-color .22s}
+.category-card:hover{transform:translateY(-7px);box-shadow:0 18px 36px #16365c1b;border-color:#a9c9ed}
+.category-card .icon{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#e5efff,#e3faf4);font-size:1.55rem}
+.category-card h3{font-size:1.13rem;font-weight:800}.category-card .tag{margin-top:16px;background:#e8f7f4;color:#08776c}
+.card{border-radius:19px}.btn{background:linear-gradient(135deg,#087e78,#10a99b)}
+@media(max-width:560px){.hero{padding:42px 5% 48px}.hero h1{letter-spacing:-.7px}.category-card{min-height:auto;padding:20px}.wrap{padding-top:28px}}
+
+/* SMARTSEVA VISUAL REDESIGN v2 */
+:root{--navy:#071b3a;--blue:#2563eb;--teal:#06b6a4;--ink:#14213d;--muted:#62718a;--bg:#eef3fb;--line:#dce6f4;--gold:#fbbf24}
+body{background:radial-gradient(ellipse at 10% 0%,#dcecff 0,transparent 38%),linear-gradient(180deg,#f4f7ff,#edf4fb 65%,#f8fbff);color:#14213d}
+header{background:linear-gradient(120deg,#07152f,#123e78 58%,#087e91);padding-top:22px;padding-bottom:22px;box-shadow:0 8px 25px #071b3a30}
+.top{gap:20px}.top h2,.logo{font-weight:900;letter-spacing:.4px;text-shadow:0 2px 12px #0003}
+.hero{background:linear-gradient(125deg,#07152f 0%,#123c76 48%,#087f91 100%);padding-top:78px;padding-bottom:82px;border-radius:0 0 36px 36px;box-shadow:0 18px 40px #123b702b}
+.hero:before{width:520px;height:520px;right:-100px;top:-200px;background:radial-gradient(circle,#7af5d966,transparent 67%)}
+.hero:after{width:380px;height:380px;right:15%;bottom:-260px;border:1px solid #ffffff30;box-shadow:0 0 0 45px #ffffff0c,0 0 0 90px #ffffff08}
+.hero h1{font-size:clamp(2.6rem,7vw,4.7rem);font-weight:950;line-height:1.06;letter-spacing:-2px;color:#fff;text-shadow:0 5px 25px #0005;max-width:850px}
+.hero h1 span{background:linear-gradient(90deg,#72f5d9,#a5e5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#e4f4ff;font-size:1.18rem;max-width:720px}
+.searchbox{max-width:720px;border-radius:20px;padding:8px;background:#fff;box-shadow:0 18px 45px #00142c70;border:1px solid #ffffff80}
+.searchbox input{padding:16px 18px;font-size:1.05rem}.searchbox button{background:linear-gradient(135deg,#0ba99b,#087e91);border-radius:14px;padding:14px 23px}
+.wrap{max-width:1240px;padding-top:44px;padding-bottom:55px}
+.category-grid{gap:22px}
+.category-card{min-height:205px;border:1px solid #d9e7f7;border-radius:24px;padding:27px;background:linear-gradient(145deg,#fff 0%,#f1f7ff 100%);box-shadow:0 10px 28px #173b6514;position:relative;overflow:hidden}
+.category-card:after{content:"";position:absolute;width:110px;height:110px;right:-35px;bottom:-40px;border-radius:50%;background:linear-gradient(135deg,#d8f5f0aa,#dceaffaa);pointer-events:none}
+.category-card:hover{transform:translateY(-8px) scale(1.015);box-shadow:0 22px 40px #173b6526;border-color:#8bbce8;background:#fff}
+.category-card .icon{width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#dbeafe,#d1fae5);font-size:1.75rem;box-shadow:0 5px 14px #174c7c12}
+.category-card h3{font-size:1.2rem;font-weight:850;color:#102d55;margin-bottom:8px}.category-card p{color:#526680;line-height:1.6}.category-card .tag{background:#dff8f2;color:#087b70;font-weight:800;padding:6px 12px}
+.panel,.card{border-radius:20px;box-shadow:0 8px 24px #16365c0b}
+footer{background:linear-gradient(120deg,#07152f,#123e78);color:#d9eaff}
+@media(max-width:850px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hero{padding:45px 5% 54px;border-radius:0 0 24px 24px}.hero h1{font-size:2.45rem;letter-spacing:-1px}.hero p{font-size:1rem}.searchbox{flex-direction:column}.searchbox button{width:100%}.category-grid{grid-template-columns:1fr;gap:15px}.category-card{min-height:unset;padding:22px}.wrap{padding-top:28px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <div class="brand">🇮🇳 SmartSeva <span>India</span></div>
+  <nav class="nav"><a href="#tools">Free tools</a><a href="#public-help">Public help</a><a href="#about">About</a></nav>
+ </div>
+</header>
+<section class="hero">
+ <div class="eyebrow">Everyday digital solutions, all in one place</div>
+ <h1>Make everyday tasks a little easier.</h1>
+ <p>Free, simple tools and practical guidance for students, families, job seekers and everyday internet users across India.</p>
+ <div class="searchbox"><input id="search" type="search" placeholder="Search a tool — e.g. EMI, age, CGPA..." aria-label="Search tools"><button onclick="searchTools()">Search</button></div>
+</section>
+
+<main class="wrap">
+ <section id="tools">
+  <div id="homeCategories">
+   <div class="section-head"><div><h2>Explore 7 Main Categories</h2><p>Choose a category box to see its tools and subtopics.</p></div></div>
+   <div class="grid category-grid">
+    <article class="card tool-card category-card" onclick="showCategory('money')"><div class="icon">💰</div><h3>Money &amp; Finance</h3><p>Calculators, investments, loans and money planning.</p><span class="tag">Explore Finance</span></article>
+    <article class="card tool-card category-card" onclick="showCategory('student')"><div class="icon">🎓</div><h3>Student Corner</h3><p>Student calculators, scholarship help and learning tools.</p><span class="tag">Explore Students</span></article>
+    <article class="card tool-card category-card" onclick="showCategory('jobs')"><div class="icon">💼</div><h3>Jobs &amp; Careers</h3><p>Job information, career guidance and preparation.</p><span class="tag">Explore Careers</span></article>
+    <article class="card tool-card category-card" onclick="showCategory('documents')"><div class="icon">📄</div><h3>Document Tools</h3><p>Writing help and useful document utilities.</p><span class="tag">Explore Documents</span></article>
+    <article class="card tool-card category-card" onclick="showCategory('government')"><div class="icon">🏛️</div><h3>Government Services</h3><p>Official portals and public-service guidance.</p><span class="tag">Explore Services</span></article>
+    <article class="card tool-card category-card" onclick="showCategory('daily')"><div class="icon">🛠️</div><h3>Daily Life Tools</h3><p>Everyday calculators and practical helpers.</p><span class="tag">Explore Daily Tools</span></article>
+    <article class="card tool-card category-card" onclick="showCategory('farmers')"><div class="icon">🌾</div><h3>Farmers Corner</h3><p>Farm-related information and helpful tools.</p><span class="tag">Explore Farming</span></article>
+   </div>
+  </div>
+  <div id="categoryView" class="hidden">
+   <div class="section-head"><div><h2 id="categoryTitle">Category</h2><p id="categoryDesc">Select a subtopic below.</p></div><button class="btn secondary" type="button" onclick="backHomeCategories(true)">← Back to 7 Categories</button></div>
+   <div class="grid" id="categoryTools"></div>
+  </div>
+  <div id="panelHome"><div class="panel" id="toolPanel" aria-live="polite">
+   <div class="panel-top"><div><h3 id="panelTitle">Tool</h3><p id="panelDesc" class="note"></p></div><button class="close" onclick="closeTool()">✕ Close</button></div>
+   <div id="panelBody"></div>
+  </div></div>
+ </section>
+
+ <section id="public-help" style="margin-top:48px">
+  <div class="section-head"><div><h2>Trusted public-service links</h2><p>Go directly to official portals. SmartSeva India is an independent information website, not a government website.</p></div></div>
+  <div class="grid">
+   <div class="card"><div class="icon">🏛️</div><h3>National Portal of India</h3><p>Government information and links to public services.</p><p style="margin-top:12px"><a href="https://www.india.gov.in/" target="_blank" rel="noopener">Visit india.gov.in ↗</a></p></div>
+   <div class="card"><div class="icon">🎓</div><h3>National Scholarship Portal</h3><p>Check scholarship notices, eligibility and application updates.</p><p style="margin-top:12px"><a href="https://scholarships.gov.in/" target="_blank" rel="noopener">Visit scholarships.gov.in ↗</a></p></div>
+   <div class="card"><div class="icon">🪪</div><h3>UIDAI</h3><p>Official Aadhaar information and online services.</p><p style="margin-top:12px"><a href="https://uidai.gov.in/" target="_blank" rel="noopener">Visit uidai.gov.in ↗</a></p></div>
+   <div class="card"><div class="icon">💼</div><h3>National Career Service</h3><p>Government employment and career-related services.</p><p style="margin-top:12px"><a href="https://www.ncs.gov.in/" target="_blank" rel="noopener">Visit ncs.gov.in ↗</a></p></div>
+   <div class="card"><div class="icon">🛡️</div><h3>National Cyber Crime Portal</h3><p>Official portal to report cybercrime in India.</p><p style="margin-top:12px"><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">Visit cybercrime.gov.in ↗</a></p></div>
+   <div class="card"><div class="icon">🛂</div><h3>Passport Seva</h3><p>Official passport application and appointment information.</p><p style="margin-top:12px"><a href="https://www.passportindia.gov.in/" target="_blank" rel="noopener">Visit passportindia.gov.in ↗</a></p></div>
+  </div>
+ </section>
+
+ <section id="about" style="margin-top:48px">
+  <div class="section-head"><div><h2>About SmartSeva India</h2><p>Useful digital help, made simpler.</p></div></div>
+  <div class="card">
+   <p>SmartSeva India is an independent public-help project. Our aim is to make common digital tasks easier through simple calculators, writing helpers and links to trusted official services.</p>
+   <div class="notice"><strong>Please note:</strong> SmartSeva India is not affiliated with any government department. We do not issue certificates, process government applications or guarantee scholarship eligibility. Always confirm current rules, dates and requirements on the relevant official website.</div>
+   <p class="note">Privacy-first approach: the calculators on this first version run in your browser. Do not enter bank passwords, OTPs, Aadhaar numbers or other sensitive information into general-purpose tools.</p>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="foot"><div><strong>🇮🇳 SmartSeva India</strong><p class="small">Everyday digital solutions, all in one place.</p></div><div><a href="#tools">Free tools</a> · <a href="#public-help">Public help</a> · <a href="#about">About</a><p class="small">© <span id="year"></span> SmartSeva India. Independent information service.</p></div></div>
+</footer>
+<script>
+const $=id=>document.getElementById(id);
+$("year").textContent=new Date().getFullYear();
+const categoryInfo={
+ money:{title:"💰 Money & Finance",desc:"Choose a finance calculator or helper.",tools:["emi","sip","lumpsum","stepup","swp","gst","fd","rd","compound","tax","budget"] ,extras:[]},
+ student:{title:"🎓 Student Corner",desc:"Student calculators and study support.",tools:["cgpa","scholarship","marks","attendance"] ,extras:[]},
+ jobs:{title:"💼 Jobs & Careers",desc:"Career resources and job support.",tools:["govjobs","privjobs","resume","career"],extras:[]},
+ documents:{title:"📄 Document Tools",desc:"Helpful writing and document utilities.",tools:["letter","pdftools","img2pdf"] ,extras:[]},
+ government:{title:"🏛️ Government Services",desc:"Guidance and links to official services.",tools:["scholarship","aadhaar","pan","passport","schemes"],extras:[]},
+ daily:{title:"🛠️ Daily Life Tools",desc:"Everyday calculators and useful tools.",tools:["age","percentage","fuel","unit","datecalc","discount"],extras:[]},
+ farmers:{title:"🌾 Farmers Corner",desc:"Farm-related tools and information.",tools:["crops","weather","farmschemes","unit"] ,extras:[]},
+};
+/* Subtopics that are not full tools yet. They still open a helpful panel when clicked. */
+const extraInfo={
+ "Tax Calculator":{desc:"Income tax rules change every year, so check the official calculator.",links:[["Income Tax Department","https://www.incometax.gov.in/"]]},
+ "Government Job Finder":{desc:"Search central and state government job listings.",links:[["National Career Service","https://www.ncs.gov.in/"],["National Portal of India","https://www.india.gov.in/"]]},
+ "Private Jobs & Internships":{desc:"Find private-sector jobs and internships.",links:[["National Career Service","https://www.ncs.gov.in/"]]},
+ "Resume Builder":{desc:"A simple resume builder is planned for a future update.",links:[]},
+ "Career Guidance":{desc:"Career counselling and skill information.",links:[["National Career Service","https://www.ncs.gov.in/"]]},
+ "PDF Tools":{desc:"Merge, split and compress PDFs is planned for a future update.",links:[]},
+ "Image to PDF":{desc:"Convert images into one PDF is planned for a future update.",links:[]},
+ "Aadhaar Services":{desc:"Always use the official UIDAI website for Aadhaar services.",links:[["UIDAI","https://uidai.gov.in/"]]},
+ "PAN Services":{desc:"Use the Income Tax Department website for PAN services.",links:[["Income Tax Department","https://www.incometax.gov.in/"]]},
+ "Passport Seva":{desc:"Official passport application and appointment information.",links:[["Passport Seva","https://www.passportindia.gov.in/"]]},
+ "Government Scheme Guide":{desc:"Find government schemes you may be eligible for.",links:[["myScheme","https://www.myscheme.gov.in/"],["National Portal of India","https://www.india.gov.in/"]]},
+ "Crop Information":{desc:"Official agriculture information and notices.",links:[["Dept. of Agriculture & Farmers Welfare","https://agricoop.nic.in/"]]},
+ "Weather & Farming Help":{desc:"Official weather forecasts and warnings.",links:[["India Meteorological Department","https://mausam.imd.gov.in/"]]},
+ "Government Farmer Schemes":{desc:"Check official farmer schemes such as PM-KISAN.",links:[["PM-KISAN","https://pmkisan.gov.in/"],["myScheme","https://www.myscheme.gov.in/"]]}
+};
+const toolIcons={emi:"🏦",sip:"📈",lumpsum:"💎",stepup:"📊",swp:"💸",gst:"🧾",cgpa:"🎓",scholarship:"📚",letter:"✍️",age:"🎂",percentage:"％",fuel:"⛽",fd:"🏧",rd:"🗓️",compound:"🔁",budget:"👛",marks:"📝",attendance:"✅",unit:"📏",datecalc:"📅",discount:"🏷️"};
+const toolKeywords={emi:"loan emi interest bank home car repayment",sip:"sip mutual fund monthly investment",lumpsum:"lump sum one time investment fd future value",stepup:"step up sip increase investment",swp:"swp withdrawal pension retirement income",gst:"gst tax price bill",cgpa:"cgpa percentage marks grade university",scholarship:"scholarship student portal nsp aid",letter:"letter application complaint leave formal document",age:"age birthday date of birth",percentage:"percentage percent marks ratio",fuel:"fuel petrol diesel trip mileage cost",fd:"fd fixed deposit bank maturity interest",rd:"rd recurring deposit monthly bank maturity",compound:"compound interest amount growth",budget:"budget planner income expenses savings 50 30 20",marks:"marks total percentage subjects exam",attendance:"attendance classes present percentage 75 bunk",unit:"unit converter length weight area acre hectare temperature litre",datecalc:"date difference days between dates calculator",discount:"discount sale offer price percent off"};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function toolCard(type){const t=titles[type];return `<article class="card tool-card" tabindex="0" role="button" data-keywords="${esc(toolKeywords[type]||"")}" onclick="openTool('${type}',this)" onkeydown="if(event.key==='Enter')openTool('${type}',this)" aria-expanded="false"><span class="chev" aria-hidden="true">▾</span><div class="icon">${toolIcons[type]||"🛠️"}</div><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><span class="tag">Free tool</span></article>`}
+function soonCard(name){const tag="Free tool",d=(extraInfo[name]&&extraInfo[name].desc)||"This subtopic is planned for a future update.";
+ return `<article class="card tool-card" tabindex="0" role="button" data-name="${esc(name)}" onclick="openExtra(this)" onkeydown="if(event.key==='Enter')openExtra(this)" aria-expanded="false"><span class="chev" aria-hidden="true">▾</span><div class="icon">${ai?"🤖":"✨"}</div><h3>${esc(name)}</h3><p>${esc(d)}</p><span class="tag" >${tag}</span></article>`}
+function openExtra(card){const name=card.dataset.name;
+ const info=extraInfo[name]||{desc:"",links:[]},key="soon:"+name;
+ titles[key]=[name,"This tool is not ready yet."];
+ templates[key]=`<div class="notice"><strong>Coming soon.</strong> ${esc(info.desc||"We are still building this subtopic.")}</div>`+(info.links.length?`<p class="note">Meanwhile, use the official website${info.links.length>1?"s":""}:</p><ul class="info-list links">${info.links.map(l=>`<li><a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])} ↗</a></li>`).join("")}</ul>`:`<p class="note">Please try our other tools in the meantime.</p>`);
+ openTool(key,card)}
+let searching=false;
+function showView(title,desc,html,scroll){$("homeCategories").classList.add("hidden");$("categoryView").classList.remove("hidden");$("categoryTitle").textContent=title;$("categoryDesc").textContent=desc;parkPanel();$("categoryTools").innerHTML=html;if(scroll)$("categoryView").scrollIntoView({behavior:"smooth",block:"start"});}
+function showCategory(key){const data=categoryInfo[key];if(!data)return;searching=false;showView(data.title,data.desc,data.tools.map(toolCard).join("")+data.extras.map(soonCard).join(""),true);}
+function backHomeCategories(scroll=true){searching=false;parkPanel();$("categoryView").classList.add("hidden");$("homeCategories").classList.remove("hidden");if(scroll)$("homeCategories").scrollIntoView({behavior:"smooth",block:"start"});}
+function searchTools(){const q=$("search").value.trim().toLowerCase();if(!q){if(searching)backHomeCategories(false);return;}
+ const words=q.split(/\s+/);const hit=text=>words.every(w=>new RegExp('\\b'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(text));
+ const tools=[...new Set(Object.values(categoryInfo).flatMap(c=>c.tools))].filter(t=>hit((titles[t].join(" ")+" "+(toolKeywords[t]||"")).toLowerCase()));
+ const extras=[...new Set(Object.values(categoryInfo).flatMap(c=>c.extras))].filter(n=>hit(n.toLowerCase()));
+ searching=true;
+ const html=tools.map(toolCard).join("")+extras.map(soonCard).join("")||'<div class="card"><h3>No match found</h3><p>Try a different word, for example EMI, age, GST or CGPA.</p></div>';
+ showView("Search results",`${tools.length+extras.length} result(s) for "${$("search").value.trim()}"`,html,false);}
+$("search").addEventListener("input",searchTools);
+document.addEventListener("keydown",e=>{if(e.target&&e.target.id==="aiInput"&&e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendAI();}});
+const UNITS={length:{m:1,km:1000,cm:.01,mm:.001,mile:1609.344,yard:.9144,foot:.3048,inch:.0254},weight:{kg:1,gram:.001,quintal:100,tonne:1000,pound:.45359237,ounce:.028349523125},area:{"sq metre":1,"sq foot":.09290304,"sq yard":.83612736,cent:40.468564224,guntha:101.17141056,acre:4046.8564224,hectare:10000},volume:{litre:1,ml:.001,"cubic metre":1000,"gallon (US)":3.785411784},temp:{Celsius:1,Fahrenheit:1,Kelvin:1}};
+const inits={unit(){const c=$("uCat").value,names=Object.keys(UNITS[c]),opt=n=>`<option>${n}</option>`;$("uFrom").innerHTML=names.map(opt).join("");$("uTo").innerHTML=names.map(opt).join("");$("uTo").selectedIndex=Math.min(1,names.length-1);const r=$("result");if(r)r.classList.remove("show")}};
+function parkPanel(){const p=$("toolPanel");p.classList.remove("show");$("panelHome").appendChild(p);document.querySelectorAll(".tool-card.open").forEach(c=>{c.classList.remove("open");c.setAttribute("aria-expanded","false")});}
+function openTool(type,card,hint){ const panel=$("toolPanel"),grid=$("categoryTools");
+ if(card&&card.classList.contains("open")){parkPanel();return;}
+ parkPanel();
+ $("panelTitle").textContent=titles[type][0];$("panelDesc").textContent=titles[type][1];$("panelBody").innerHTML=templates[type];if(inits[type])inits[type]();
+ if(card&&grid.contains(card)){
+  // keep the card's row intact: open the panel just below that row
+  const top=card.offsetTop;let last=card;
+  [...grid.children].forEach(c=>{if(c!==panel&&c.offsetTop===top)last=c});
+  last.after(panel);card.classList.add("open");card.setAttribute("aria-expanded","true");
+ }
+ panel.classList.add("show");
+ panel.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+function closeTool(){parkPanel()}
+const titles={
+emi:["EMI Calculator","Enter the loan amount, annual interest rate and repayment period."],
+sip:["SIP Calculator","Illustrative estimate for a monthly investment. Actual returns vary and are not guaranteed."],
+swp:["SWP Calculator","Estimate regular withdrawals from an invested amount. Returns and results are illustrative, not guaranteed."],
+lumpsum:["Lump Sum Calculator","Estimate the future value of a one-time investment using annual compounding. Returns are illustrative, not guaranteed."],
+stepup:["Step-up SIP Calculator","Estimate a monthly SIP that increases by a chosen percentage each year. Returns are illustrative, not guaranteed."],
+
+fd:["FD Calculator","Estimate the maturity amount of a fixed deposit. Actual bank rates and rules vary."],
+rd:["RD Calculator","Estimate the maturity amount of a recurring monthly deposit (quarterly compounding, as most banks use)."],
+compound:["Compound Interest Calculator","See how an amount grows when interest is added back and earns interest too."],
+budget:["Budget Planner","Check how your monthly income is split between needs, wants and savings."],
+marks:["Marks Calculator","Add up subject marks and get your total and percentage."],
+attendance:["Attendance Calculator","Check your attendance percentage and how many classes you can miss or must attend."],
+unit:["Unit Converter","Convert length, weight, area, volume and temperature, including acre, hectare, cent and guntha."],
+datecalc:["Date Calculator","Find the exact gap between two dates."],
+discount:["Discount Calculator","Find the final price after one or two discounts."],
+gst:["GST Calculator","Calculate GST on a base price."],
+cgpa:["CGPA to Percentage","Enter your CGPA and the conversion factor used by your institution, if known."],
+age:["Age Calculator","Choose your date of birth."],
+percentage:["Percentage Calculator","Find what percentage one number is of another."],
+fuel:["Fuel Cost Calculator","Estimate trip fuel expenses using distance, mileage and fuel price."],
+letter:["Formal Letter Generator","Fill in the details to create a draft you can copy and edit."],
+scholarship:["Scholarship Help","Use official portals and verify eligibility and deadlines before applying."]
+};
+const resultBox='<div id="result" class="result"></div>';
+const templates={
+emi:`<div class="fields"><div class="field"><label>Loan amount (₹)</label><input id="amount" type="number" min="1" placeholder="e.g. 500000"></div><div class="field"><label>Annual interest rate (%)</label><input id="rate" type="number" min="0" step="0.01" placeholder="e.g. 9"></div><div class="field"><label>Loan period (years)</label><input id="years" type="number" min="0.1" step="0.1" placeholder="e.g. 5"></div></div><div class="actions"><button class="btn" onclick="calc('emi')">Calculate EMI</button></div>${resultBox}<p class="note">Estimate only. Lender fees, rate changes and repayment terms may affect the actual amount.</p>`,
+sip:`<div class="fields"><div class="field"><label>Monthly investment (₹)</label><input id="monthly" type="number" min="1" placeholder="e.g. 2000"></div><div class="field"><label>Expected annual return (%)</label><input id="rate" type="number" min="0" step=".1" placeholder="e.g. 12"></div><div class="field"><label>Investment period (years)</label><input id="years" type="number" min="1" placeholder="e.g. 20"></div></div><div class="actions"><button class="btn" onclick="calc('sip')">Estimate value</button></div>${resultBox}<p class="note">This is a mathematical illustration, not a prediction or investment recommendation. Market-linked returns are not guaranteed.</p>`,
+stepup:`<div class="fields"><div class="field"><label>Starting monthly investment (₹)</label><input id="monthly" type="number" min="1" placeholder="e.g. 2000"></div><div class="field"><label>Expected annual return (%)</label><input id="rate" type="number" min="0" step=".1" placeholder="e.g. 12"></div><div class="field"><label>Annual SIP increase (%)</label><input id="step" type="number" min="0" step=".1" value="10"></div><div class="field"><label>Investment period (years)</label><input id="years" type="number" min="1" step="1" placeholder="e.g. 20"></div></div><div class="actions"><button class="btn" onclick="calc('stepup')">Calculate step-up SIP</button></div>${resultBox}<p class="note">Assumes your monthly contribution rises by the selected percentage at the start of each year, with a constant illustrative monthly return. Actual market-linked returns vary and are not guaranteed.</p>`,
+swp:`<div class="fields"><div class="field"><label>Initial investment amount (₹)</label><input id="swpPrincipal" type="number" min="1" placeholder="e.g. 1000000"></div><div class="field"><label>Monthly withdrawal (₹)</label><input id="swpWithdrawal" type="number" min="1" placeholder="e.g. 10000"></div><div class="field"><label>Expected annual return (%)</label><input id="swpRate" type="number" min="0" step=".1" placeholder="e.g. 8"></div><div class="field"><label>Withdrawal period (years)</label><input id="swpYears" type="number" min="1" step="1" placeholder="e.g. 10"></div></div><div class="actions"><button class="btn" onclick="calc('swp')">Calculate SWP</button></div>${resultBox}<div id="swpPlanner" class="swp-planner" aria-live="polite"></div><p class="note">Assumes a constant monthly return derived from the annual rate and withdrawals at each month-end. The sustainable withdrawal is a mathematical estimate that would use up the investment by the end of the selected period under these assumptions. It is not a safe-income guarantee. Taxes, fees, inflation and changing market returns are not included.</p>`,
+lumpsum:`<div class="fields"><div class="field"><label>One-time investment amount (₹)</label><input id="principal" type="number" min="1" placeholder="e.g. 100000"></div><div class="field"><label>Expected annual return (%)</label><input id="rate" type="number" min="0" step=".1" placeholder="e.g. 12"></div><div class="field"><label>Investment period (years)</label><input id="years" type="number" min="1" step="1" placeholder="e.g. 10"></div></div><div class="actions"><button class="btn" onclick="calc('lumpsum')">Calculate future value</button></div>${resultBox}<p class="note">Assumes annual compounding at a constant rate. Actual market-linked returns vary and are not guaranteed. This is an illustration, not investment advice.</p>`,
+fd:`<div class="fields"><div class="field"><label>Deposit amount (₹)</label><input id="fdP" type="number" min="1" placeholder="e.g. 100000"></div><div class="field"><label>Annual interest rate (%)</label><input id="fdR" type="number" min="0" step=".01" placeholder="e.g. 7"></div><div class="field"><label>Years</label><input id="fdY" type="number" min="0" step="1" value="1"></div><div class="field"><label>Extra months</label><input id="fdM" type="number" min="0" max="11" step="1" value="0"></div><div class="field"><label>Interest compounding</label><select id="fdN"><option value="4" selected>Quarterly</option><option value="12">Monthly</option><option value="2">Half-yearly</option><option value="1">Yearly</option></select></div></div><div class="actions"><button class="btn" onclick="calc('fd')">Calculate maturity</button></div>${resultBox}<p class="note">Estimate only. Banks differ in compounding, tax (TDS) and premature-withdrawal rules.</p>`,
+rd:`<div class="fields"><div class="field"><label>Monthly deposit (₹)</label><input id="rdP" type="number" min="1" placeholder="e.g. 5000"></div><div class="field"><label>Annual interest rate (%)</label><input id="rdR" type="number" min="0" step=".01" placeholder="e.g. 6.5"></div><div class="field"><label>Period (months)</label><input id="rdM" type="number" min="1" step="1" placeholder="e.g. 24"></div></div><div class="actions"><button class="btn" onclick="calc('rd')">Calculate maturity</button></div>${resultBox}<p class="note">Uses quarterly compounding. Your bank's exact figure may differ slightly.</p>`,
+compound:`<div class="fields"><div class="field"><label>Principal (₹)</label><input id="ciP" type="number" min="1" placeholder="e.g. 50000"></div><div class="field"><label>Annual interest rate (%)</label><input id="ciR" type="number" min="0" step=".01" placeholder="e.g. 8"></div><div class="field"><label>Time (years)</label><input id="ciT" type="number" min="0.1" step=".1" placeholder="e.g. 5"></div><div class="field"><label>Compounded</label><select id="ciN"><option value="1">Yearly</option><option value="2">Half-yearly</option><option value="4">Quarterly</option><option value="12">Monthly</option></select></div></div><div class="actions"><button class="btn" onclick="calc('compound')">Calculate</button></div>${resultBox}`,
+budget:`<div class="fields"><div class="field"><label>Monthly income (₹)</label><input id="bIn" type="number" min="1" placeholder="e.g. 40000"></div><div class="field"><label>Needs: rent, food, bills, EMI (₹)</label><input id="bNeeds" type="number" min="0" placeholder="e.g. 20000"></div><div class="field"><label>Wants: outings, shopping, etc. (₹)</label><input id="bWants" type="number" min="0" placeholder="e.g. 8000"></div><div class="field"><label>Savings / investments (₹)</label><input id="bSave" type="number" min="0" placeholder="e.g. 7000"></div></div><div class="actions"><button class="btn" onclick="calc('budget')">Check my budget</button></div>${resultBox}<p class="note">The 50/30/20 rule is only a common guideline, not financial advice. Your situation may differ.</p>`,
+marks:`<div class="fields"><div class="field full"><label>Marks obtained in each subject (separate with commas)</label><input id="mList" placeholder="e.g. 78, 85, 69, 92, 74"></div><div class="field"><label>Maximum marks per subject</label><input id="mMax" type="number" min="1" value="100"></div></div><div class="actions"><button class="btn" onclick="calc('marks')">Calculate</button></div>${resultBox}`,
+attendance:`<div class="fields"><div class="field"><label>Total classes held so far</label><input id="aHeld" type="number" min="1" placeholder="e.g. 80"></div><div class="field"><label>Classes attended</label><input id="aAtt" type="number" min="0" placeholder="e.g. 62"></div><div class="field"><label>Required attendance (%)</label><input id="aReq" type="number" min="1" max="99" value="75"></div></div><div class="actions"><button class="btn" onclick="calc('attendance')">Check attendance</button></div>${resultBox}`,
+unit:`<div class="fields"><div class="field"><label>Type</label><select id="uCat" onchange="inits.unit()"><option value="length">Length</option><option value="weight">Weight</option><option value="area">Area (land)</option><option value="volume">Volume</option><option value="temp">Temperature</option></select></div><div class="field"><label>Value</label><input id="uVal" type="number" step="any" value="1"></div><div class="field"><label>From</label><select id="uFrom"></select></div><div class="field"><label>To</label><select id="uTo"></select></div></div><div class="actions"><button class="btn" onclick="calc('unit')">Convert</button></div>${resultBox}`,
+datecalc:`<div class="fields"><div class="field"><label>From date</label><input id="dFrom" type="date"></div><div class="field"><label>To date</label><input id="dTo" type="date" value="${new Date().toISOString().slice(0,10)}"></div></div><div class="actions"><button class="btn" onclick="calc('datecalc')">Find difference</button></div>${resultBox}`,
+discount:`<div class="fields"><div class="field"><label>Original price (₹)</label><input id="dcP" type="number" min="0" placeholder="e.g. 2999"></div><div class="field"><label>Discount (%)</label><input id="dcD" type="number" min="0" max="100" step=".01" placeholder="e.g. 30"></div><div class="field"><label>Extra discount (%) optional</label><input id="dcE" type="number" min="0" max="100" step=".01" value="0"></div></div><div class="actions"><button class="btn" onclick="calc('discount')">Calculate</button></div>${resultBox}`,
+gst:`<div class="fields"><div class="field"><label>Base amount (₹)</label><input id="amount" type="number" min="0" placeholder="e.g. 1000"></div><div class="field"><label>GST rate (%)</label><select id="rate"><option>5</option><option>12</option><option selected>18</option><option>28</option></select></div></div><div class="actions"><button class="btn" onclick="calc('gst')">Calculate GST</button></div>${resultBox}`,
+cgpa:`<div class="fields"><div class="field"><label>Your CGPA</label><input id="cgpa" type="number" min="0" max="10" step=".01" placeholder="e.g. 8.5"></div><div class="field"><label>Conversion factor</label><input id="factor" type="number" min="1" step=".01" value="9.5"></div></div><div class="actions"><button class="btn" onclick="calc('cgpa')">Convert</button></div>${resultBox}<p class="note">Different universities use different conversion rules. Check your institution's official formula; 9.5 is only a commonly used example, not universal.</p>`,
+age:`<div class="fields"><div class="field"><label>Date of birth</label><input id="dob" type="date" max="${new Date().toISOString().slice(0,10)}"></div></div><div class="actions"><button class="btn" onclick="calc('age')">Calculate age</button></div>${resultBox}`,
+percentage:`<div class="fields"><div class="field"><label>Value obtained</label><input id="part" type="number" placeholder="e.g. 420"></div><div class="field"><label>Total value</label><input id="whole" type="number" min=".000001" placeholder="e.g. 500"></div></div><div class="actions"><button class="btn" onclick="calc('percentage')">Calculate percentage</button></div>${resultBox}`,
+fuel:`<div class="fields"><div class="field"><label>Distance (km)</label><input id="distance" type="number" min="0" placeholder="e.g. 250"></div><div class="field"><label>Vehicle mileage (km/litre)</label><input id="mileage" type="number" min=".01" placeholder="e.g. 40"></div><div class="field"><label>Fuel price (₹/litre)</label><input id="price" type="number" min="0" placeholder="e.g. 105"></div></div><div class="actions"><button class="btn" onclick="calc('fuel')">Estimate fuel cost</button></div>${resultBox}`,
+letter:`<div class="fields"><div class="field"><label>Your name</label><input id="name" placeholder="Your full name"></div><div class="field"><label>Recipient / office</label><input id="recipient" placeholder="The Branch Manager"></div><div class="field"><label>Subject</label><input id="subject" placeholder="Request for..."></div><div class="field"><label>Purpose</label><select id="purpose"><option>Request</option><option>Complaint</option><option>Leave application</option><option>Information request</option></select></div><div class="field full"><label>Explain your request</label><textarea id="details" placeholder="Write the main points in your own words..."></textarea></div><div class="field"><label>Place / date (optional)</label><input id="place" placeholder="Town, date"></div></div><div class="actions"><button class="btn" onclick="calc('letter')">Generate letter</button><button class="btn secondary" onclick="copyResult()">Copy letter</button></div>${resultBox}`,
+scholarship:`<div class="notice">Scholarship eligibility, dates and required documents can change. Use the official portal for the latest details. Never pay an agent who promises guaranteed selection.</div><ul class="info-list"><li><strong>National Scholarship Portal:</strong> central and participating scholarship schemes. <a href="https://scholarships.gov.in/" target="_blank" rel="noopener">Open official portal ↗</a></li><li><strong>AICTE scholarships:</strong> check current student schemes and notices. <a href="https://www.aicte-india.org/" target="_blank" rel="noopener">Open AICTE ↗</a></li><li><strong>Andhra Pradesh students:</strong> check current state education and welfare information through <a href="https://ap.gov.in/" target="_blank" rel="noopener">AP Government ↗</a>.</li><li><strong>Telangana students:</strong> check current state services through <a href="https://telangana.gov.in/" target="_blank" rel="noopener">Telangana Government ↗</a>.</li></ul><p class="note">Before applying, verify the scheme's official notification, income limits, course rules, institution requirements and deadline.</p>`
+};
+
+function val(id){return Number($(id).value)}
+function showResult(s){const r=$("result");r.textContent=String(s).replace(/\\n/g,"\n");r.style.whiteSpace="pre-line";r.classList.add("show")}
+function money(n){return "₹"+n.toLocaleString("en-IN",{maximumFractionDigits:2})}
+function calc(t){
+try{
+if(t==="emi"){let p=val("amount"),r=val("rate")/1200,n=val("years")*12;if(!(p>0&&n>0&&val("rate")>=0))throw Error("Enter valid loan details.");let e=r===0?p/n:p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);showResult(`Estimated monthly EMI: ${money(e)}\nTotal repayment: ${money(e*n)}\nTotal interest: ${money(e*n-p)}`)}
+if(t==="sip"){let p=val("monthly"),r=val("rate")/1200,n=val("years")*12;if(!(p>0&&n>0&&val("rate")>=0))throw Error("Enter valid investment details.");let fv=r===0?p*n:p*((Math.pow(1+r,n)-1)/r)*(1+r);showResult(`Estimated future value: ${money(fv)}\nTotal invested: ${money(p*n)}\nIllustrative gain: ${money(fv-p*n)}`)}
+if(t==="stepup"){let p=val("monthly"),annual=val("rate"),step=val("step")/100,years=val("years");if(!(p>0&&years>0&&annual>=0&&step>=0))throw Error("Enter valid SIP amount, return, annual increase and period.");let monthlyRate=annual/1200,balance=0,invested=0;for(let month=0;month<years*12;month++){let contribution=p*Math.pow(1+step,Math.floor(month/12));invested+=contribution;balance=(balance+contribution)*(1+monthlyRate);}showResult(`Estimated future value: ${money(balance)}\\nTotal amount invested: ${money(invested)}\\nIllustrative gain: ${money(balance-invested)}\\nStarting monthly SIP: ${money(p)}\\nMonthly SIP in final year: ${money(p*Math.pow(1+step,years-1))}`)}
+if(t==="swp"){let principal=val("swpPrincipal"),withdrawal=val("swpWithdrawal"),annual=val("swpRate"),years=val("swpYears"),months=years*12;if(!(principal>0&&withdrawal>0&&annual>=0&&years>0&&Number.isInteger(months)&&months<=1200))throw Error("Enter a valid investment, monthly withdrawal, return rate and period (up to 100 years).");let rate=Math.pow(1+annual/100,1/12)-1;function runSwp(payment,keepPoints=false){let balance=principal,total=0,paid=0,points=[{m:0,b:balance}];for(let m=1;m<=months;m++){balance*=1+rate;let paidNow=Math.min(payment,balance);balance-=paidNow;total+=paidNow;if(paidNow>0)paid++;if(keepPoints&&(m%12===0||m===months||balance===0))points.push({m,b:balance});if(balance<=0.000001){balance=0;break;}}return {balance,total,paid,points};}let result=runSwp(withdrawal,true);let sustainable=rate===0?principal/months:(principal*rate/(1-Math.pow(1+rate,-months)));let depletion=result.balance===0&&result.paid<months;let lines=[`Estimated balance remaining: ${money(result.balance)}`,`Total withdrawn: ${money(result.total)}`,`Monthly withdrawal entered: ${money(withdrawal)}`,`Withdrawals completed: ${result.paid} months`,depletion?`Funds may run out before ${years} years.`:`Illustrative balance remains after ${years} years.`];showResult(lines.join("\n"));let planner=$("swpPlanner");let lastYearMonthly=result.points.length?result.points[result.points.length-1].b:result.balance;let maxLabel=sustainable>0?money(sustainable):money(0);let points=result.points;let w=640,h=220,pad=34,maxVal=Math.max(principal,...points.map(p=>p.b),1);let coords=points.map((p,i)=>{let x=pad+(p.m/months)*(w-pad*2),y=h-pad-(p.b/maxVal)*(h-pad*2);return `${x.toFixed(1)},${y.toFixed(1)}`;});let path=coords.map((c,i)=>(i?"L":"M")+c).join(" ");let chart=`<svg class="swp-chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="Illustrative investment balance over the withdrawal period"><line x1="${pad}" y1="${h-pad}" x2="${w-pad}" y2="${h-pad}" stroke="#9aaabd"/><line x1="${pad}" y1="${pad}" x2="${pad}" y2="${h-pad}" stroke="#9aaabd"/><path d="${path}" fill="none" stroke="#0d9488" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="${pad}" y="18" fill="#64748b" font-size="12">Balance (₹)</text><text x="${pad}" y="${h-8}" fill="#64748b" font-size="12">Start</text><text x="${w-pad}" y="${h-8}" text-anchor="end" fill="#64748b" font-size="12">${years} years</text></svg>`;planner.innerHTML=`<h4>SWP Income &amp; Sustainability Planner</h4><div class="swp-metric">Estimated monthly withdrawal to use the investment over ${years} years: ${maxLabel}</div><p class="note">This is a mathematical estimate under a constant-return assumption—not a recommended or guaranteed withdrawal. Your entered withdrawal is ${depletion?"higher than this estimate, so the balance runs out early.":"within this estimate for the selected period."}</p><h4>Estimated balance over time</h4>${chart}<div class="swp-legend">Starting balance: ${money(principal)} · Ending balance in your scenario: ${money(result.balance)} · Total withdrawals: ${money(result.total)}</div>`;planner.classList.add("show");}
+if(t==="lumpsum"){let p=val("principal"),r=val("rate")/100,n=val("years");if(!(p>0&&n>0&&val("rate")>=0))throw Error("Enter a valid investment amount, return rate and period.");let fv=p*Math.pow(1+r,n);showResult(`Estimated future value: ${money(fv)}\nOne-time amount invested: ${money(p)}\nIllustrative gain: ${money(fv-p)}`)}
+if(t==="gst"){let p=val("amount"),r=val("rate");if(!(p>=0))throw Error("Enter a valid amount.");showResult(`GST amount: ${money(p*r/100)}\nTotal including GST: ${money(p*(1+r/100))}`)}
+if(t==="cgpa"){let c=val("cgpa"),f=val("factor");if(!(c>=0&&c<=10&&f>0))throw Error("Enter CGPA between 0 and 10 and a valid factor.");showResult(`Indicative percentage: ${(c*f).toFixed(2)}%\nConfirm the official conversion formula with your institution.`)}
+if(t==="age"){let d=$("dob").value;if(!d)throw Error("Choose your date of birth.");let b=new Date(d+"T00:00:00"),now=new Date();if(b>now)throw Error("Date of birth cannot be in the future.");let y=now.getFullYear()-b.getFullYear(),m=now.getMonth()-b.getMonth(),days=now.getDate()-b.getDate();if(days<0){m--;days+=new Date(now.getFullYear(),now.getMonth(),0).getDate()}if(m<0){y--;m+=12}showResult(`Your age is ${y} years, ${m} months and ${days} days.`)}
+if(t==="percentage"){let a=val("part"),b=val("whole");if(!(b>0))throw Error("Total value must be greater than zero.");showResult(`${a} is ${(a/b*100).toFixed(2)}% of ${b}.`)}
+if(t==="fuel"){let d=val("distance"),m=val("mileage"),p=val("price");if(!(d>=0&&m>0&&p>=0))throw Error("Enter valid distance, mileage and fuel price.");showResult(`Fuel required: ${(d/m).toFixed(2)} litres\nEstimated fuel cost: ${money(d/m*p)}`)}
+if(t==="letter"){let name=$("name").value.trim(),rec=$("recipient").value.trim(),sub=$("subject").value.trim(),purpose=$("purpose").value,details=$("details").value.trim(),place=$("place").value.trim();if(!name||!rec||!sub||!details)throw Error("Please complete your name, recipient, subject and request details.");showResult(`${place?place+"\\n\\n":""}To,\\n${rec}\\n\\nSubject: ${sub}\\n\\nRespected Sir/Madam,\\n\\nI am ${name}. I am writing to submit this ${purpose.toLowerCase()} regarding the following matter:\\n\\n${details}\\n\\nI kindly request you to consider my ${purpose.toLowerCase()} and take the necessary action. Thank you for your time and consideration.\\n\\nYours faithfully,\\n${name}`)}
+if(t==="fd"){let P=val("fdP"),r=val("fdR")/100,n=val("fdN"),yrs=val("fdY")+val("fdM")/12;if(!(P>0&&r>=0&&yrs>0))throw Error("Enter a valid amount, rate and period.");let A=P*Math.pow(1+r/n,n*yrs);showResult(`Estimated maturity amount: ${money(A)}\nAmount deposited: ${money(P)}\nInterest earned: ${money(A-P)}`)}
+if(t==="rd"){let R=val("rdP"),rate=val("rdR"),m=val("rdM");if(!(R>0&&rate>=0&&m>0&&Number.isInteger(m)))throw Error("Enter a valid monthly deposit, rate and whole number of months.");let i=rate/400,M=0;for(let k=1;k<=m;k++){M+=R*Math.pow(1+i,(m-k+1)/3)}if(i===0)M=R*m;showResult(`Estimated maturity amount: ${money(M)}\nTotal deposited: ${money(R*m)}\nInterest earned: ${money(M-R*m)}`)}
+if(t==="compound"){let P=val("ciP"),r=val("ciR")/100,y=val("ciT"),n=val("ciN");if(!(P>0&&r>=0&&y>0))throw Error("Enter a valid principal, rate and time.");let A=P*Math.pow(1+r/n,n*y);showResult(`Final amount: ${money(A)}\nCompound interest earned: ${money(A-P)}\nSimple interest would be: ${money(P*r*y)}`)}
+if(t==="budget"){let inc=val("bIn"),nd=val("bNeeds"),wn=val("bWants"),sv=val("bSave");if(!(inc>0&&nd>=0&&wn>=0&&sv>=0))throw Error("Enter your income and amounts (0 or more).");let spent=nd+wn+sv,left=inc-spent,pc=x=>(x/inc*100).toFixed(1)+"%";showResult(`Needs: ${money(nd)} (${pc(nd)})\nWants: ${money(wn)} (${pc(wn)})\nSavings: ${money(sv)} (${pc(sv)})\n`+(left>=0?`Unallocated: ${money(left)}`:`Over budget by: ${money(-left)}`)+`\n\nCommon 50/30/20 guideline for your income:\nNeeds ${money(inc*.5)} · Wants ${money(inc*.3)} · Savings ${money(inc*.2)}`)}
+if(t==="marks"){let arr=$("mList").value.split(/[,\s]+/).filter(Boolean).map(Number),mx=val("mMax");if(!arr.length||arr.some(x=>isNaN(x)||x<0)||!(mx>0))throw Error("Enter marks as numbers separated by commas, and a valid maximum.");if(arr.some(x=>x>mx))throw Error("A subject mark is higher than the maximum marks.");let tot=arr.reduce((a,b)=>a+b,0);showResult(`Subjects: ${arr.length}\nTotal marks: ${tot} out of ${mx*arr.length}\nPercentage: ${(tot/(mx*arr.length)*100).toFixed(2)}%`)}
+if(t==="attendance"){let h=val("aHeld"),a=val("aAtt"),q=val("aReq");if(!(h>0&&a>=0&&a<=h&&q>0&&q<100))throw Error("Enter valid numbers. Attended classes cannot be more than classes held.");let cur=a/h*100,msg;if(cur>=q){let can=Math.floor(a*100/q-h);msg=`You can miss up to ${can} more class${can===1?"":"es"} and stay at ${q}% or above.`}else{let need=Math.ceil((q*h-100*a)/(100-q));msg=`You must attend the next ${need} class${need===1?"":"es"} in a row to reach ${q}%.`}showResult(`Current attendance: ${cur.toFixed(2)}%\n${msg}`)}
+if(t==="unit"){let c=$("uCat").value,v=val("uVal"),f=$("uFrom").value,to=$("uTo").value;if(isNaN(v)||$("uVal").value==="")throw Error("Enter a value to convert.");let out;if(c==="temp"){let k=f==="Celsius"?v+273.15:f==="Fahrenheit"?(v-32)*5/9+273.15:v;out=to==="Celsius"?k-273.15:to==="Fahrenheit"?(k-273.15)*9/5+32:k}else out=v*UNITS[c][f]/UNITS[c][to];showResult(`${v} ${f} = ${Number(out.toPrecision(8)).toLocaleString("en-IN",{maximumFractionDigits:6})} ${to}`)}
+if(t==="datecalc"){let a=$("dFrom").value,b=$("dTo").value;if(!a||!b)throw Error("Choose both dates.");let d1=new Date(a+"T00:00:00"),d2=new Date(b+"T00:00:00");if(d1>d2)[d1,d2]=[d2,d1];let y=d2.getFullYear()-d1.getFullYear(),m=d2.getMonth()-d1.getMonth(),d=d2.getDate()-d1.getDate();if(d<0){m--;d+=new Date(d2.getFullYear(),d2.getMonth(),0).getDate()}if(m<0){y--;m+=12}let days=Math.round((d2-d1)/864e5);showResult(`Difference: ${y} years, ${m} months, ${d} days\nTotal days: ${days.toLocaleString("en-IN")}\nTotal weeks: ${Math.floor(days/7)} weeks and ${days%7} days`)}
+if(t==="discount"){let p=val("dcP"),d=val("dcD"),e=val("dcE");if(!(p>=0&&d>=0&&d<=100&&e>=0&&e<=100))throw Error("Enter a valid price and discounts between 0 and 100.");let f=p*(1-d/100)*(1-e/100);showResult(`Final price: ${money(f)}\nYou save: ${money(p-f)} (${p?((p-f)/p*100).toFixed(2):0}% off in total)`)}
+}catch(e){showResult("⚠️ "+e.message)}
+}
+function copyResult(){const r=$("result");if(!r||!r.classList.contains("show")){alert("Generate the letter first.");return}navigator.clipboard.writeText(r.textContent).then(()=>alert("Copied to clipboard.")).catch(()=>alert("Select and copy the generated text."))}
+</script>
+<script>
+/* ===== Additional free tools (part A) ===== */
+const T2={};
+const lk=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t} ↗</a>`;
+const out2=h=>{$("out2").innerHTML=h};
+const OUT='<div id="out2" class="rich" aria-live="polite"></div>';
+const rupee=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+function reg(k,o){toolIcons[k]=o.icon;toolKeywords[k]=o.kw||"";titles[k]=[o.title,o.desc];templates[k]=o.html;if(o.init)inits[k]=o.init}
+const sel=(id,opts,extra="")=>`<select id="${id}" ${extra}>${opts.map(o=>Array.isArray(o)?`<option value="${esc(o[0])}">${esc(o[1])}</option>`:`<option>${esc(o)}</option>`).join("")}</select>`;
+const btn=(fn,label)=>`<div class="actions"><button class="btn" onclick="${fn}">${label}</button></div>`;
+
+/* ---------- Income tax ---------- */
+function slabTax(inc,slabs){let tax=0,prev=0;for(const[up,r]of slabs){if(inc>prev)tax+=(Math.min(inc,up)-prev)*r;prev=up}return tax}
+T2.tax=()=>{
+  const gross=val("txGross"),sal=$("txSal").value==="yes",ded=val("txDed")||0,age=$("txAge").value;
+  if(!(gross>=0)||$("txGross").value==="")return out2("⚠️ Enter your annual income.");
+  // New regime (Section 115BAC), FY 2026-27
+  const nTax=Math.max(0,gross-(sal?75000:0));
+  let nt=slabTax(nTax,[[400000,0],[800000,.05],[1200000,.10],[1600000,.15],[2000000,.20],[2400000,.25],[Infinity,.30]]);
+  if(nTax<=1200000)nt=0;else nt=Math.min(nt,nTax-1200000);       // rebate + marginal relief
+  const nTotal=nt*1.04;
+  // Old regime
+  const oTax=Math.max(0,gross-(sal?50000:0)-ded),ex=age==="60"?300000:age==="80"?500000:250000;
+  const oSlabs=age==="80"?[[500000,0],[1000000,.2],[Infinity,.3]]:[[ex,0],[500000,.05],[1000000,.20],[Infinity,.30]];
+  let ot=slabTax(oTax,oSlabs);if(oTax<=500000)ot=0;const oTotal=ot*1.04;
+  const better=nTotal<=oTotal?"new":"old",diff=Math.abs(nTotal-oTotal);
+  const box=(n,t,tx,tot,w)=>`<div class="box ${w?"win":""}"><strong>${n}</strong><p>Taxable income: ${rupee(tx)}</p><p>Tax + 4% cess: <b>${rupee(tot)}</b></p><p>Monthly: ${rupee(tot/12)}</p>${w?'<span class="pill">Lower tax</span>':""}</div>`;
+  out2(`<div class="cmp">${box("New regime (default)",0,nTax,nTotal,better==="new")}${box("Old regime",0,oTax,oTotal,better==="old")}</div><div class="swp-metric">${diff<1?"Both regimes give the same tax.":`The ${better} regime saves you about ${rupee(diff)} a year.`}</div><p class="note">Based on FY 2026-27 (AY 2027-28) slabs for individuals: new regime ₹0–4L nil, then 5%, 10%, 15%, 20%, 25%, 30% above ₹24L, with rebate making income up to ₹12L tax-free; old regime ₹2.5L basic exemption. Surcharge (income above ₹50 lakh), capital-gains and special-rate income are not included. Rules can change, so confirm on ${lk("https://www.incometax.gov.in/","the Income Tax Department website")}.</p>`)};
+reg("tax",{icon:"🧮",title:"Income Tax Calculator",desc:"Compare old and new tax regimes for an individual (FY 2026-27). Estimate only.",kw:"income tax itr regime slab rebate 87a salary new old",
+ html:`<div class="fields"><div class="field"><label>Annual income before deductions (₹)</label><input id="txGross" type="number" min="0" placeholder="e.g. 1200000"></div><div class="field"><label>Salaried / pensioner?</label>${sel("txSal",[["yes","Yes (standard deduction applies)"],["no","No"]])}</div><div class="field"><label>Age group</label>${sel("txAge",[["59","Below 60"],["60","60 to 79"],["80","80 or above"]])}</div><div class="field"><label>Old regime deductions: 80C, 80D, HRA, etc. (₹)</label><input id="txDed" type="number" min="0" value="0"></div></div>${btn("T2.tax()","Compare regimes")}${OUT}`});
+
+/* ---------- Resume builder ---------- */
+const lines=t=>t.split("\n").map(x=>x.trim()).filter(Boolean);
+T2.resumeHtml=()=>{
+  const g=i=>$(i).value.trim();if(!g("rsName"))return null;
+  const sk=g("rsSkills").split(",").map(x=>x.trim()).filter(Boolean);
+  const sec=(t,items)=>items.length?`<h5>${t}</h5><ul style="padding-left:18px;margin:0">${items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
+  return `<h1>${esc(g("rsName"))}</h1><p>${esc(g("rsRole"))}</p><p>${[g("rsPhone"),g("rsEmail"),g("rsCity")].filter(Boolean).map(esc).join(" · ")}</p>${g("rsSum")?`<h5>Profile</h5><p>${esc(g("rsSum"))}</p>`:""}${sec("Education",lines(g("rsEdu")))}${sec("Experience",lines(g("rsExp")))}${sec("Projects & achievements",lines(g("rsProj")))}${sk.length?`<h5>Skills</h5><p>${sk.map(esc).join(" · ")}</p>`:""}`};
+T2.resume=()=>{const h=T2.resumeHtml();if(!h)return out2("⚠️ Please enter at least your name.");out2(`<div class="resume" id="rsOut">${h}</div><div class="actions"><button class="btn" onclick="T2.resumePrint()">Print / Save as PDF</button><button class="btn secondary" onclick="T2.resumeCopy()">Copy text</button></div><p class="note">In the print window choose "Save as PDF". Everything stays in your browser.</p>`)};
+T2.resumePrint=()=>{const w=window.open("","_blank");if(!w)return alert("Please allow pop-ups to print.");w.document.write(`<!doctype html><title>Resume</title><style>body{font-family:Arial,sans-serif;max-width:780px;margin:30px auto;padding:0 20px;color:#111}h1{margin:0;font-size:26px}h5{margin:18px 0 4px;border-bottom:1px solid #999;font-size:13px;letter-spacing:.08em;text-transform:uppercase}p,li{margin:3px 0;font-size:14px}</style>${$("rsOut").innerHTML}`);w.document.close();w.focus();setTimeout(()=>w.print(),300)};
+T2.resumeCopy=()=>navigator.clipboard.writeText($("rsOut").innerText).then(()=>alert("Resume text copied.")).catch(()=>alert("Select and copy the text."));
+reg("resume",{icon:"📄",title:"Resume Builder",desc:"Fill in your details and get a clean one-page resume you can print or save as PDF.",kw:"resume cv curriculum vitae job biodata",
+ html:`<div class="fields"><div class="field"><label>Full name</label><input id="rsName"></div><div class="field"><label>Target role / headline</label><input id="rsRole" placeholder="e.g. Fresher Accountant"></div><div class="field"><label>Phone</label><input id="rsPhone"></div><div class="field"><label>Email</label><input id="rsEmail" type="email"></div><div class="field"><label>City</label><input id="rsCity"></div><div class="field"><label>Skills (comma separated)</label><input id="rsSkills" placeholder="Excel, Tally, Communication"></div><div class="field full"><label>Short profile</label><textarea id="rsSum" style="min-height:70px" placeholder="Two lines about you"></textarea></div><div class="field full"><label>Education (one per line)</label><textarea id="rsEdu" style="min-height:80px" placeholder="B.Com, Andhra University, 2025, 8.2 CGPA"></textarea></div><div class="field full"><label>Experience / internships (one per line)</label><textarea id="rsExp" style="min-height:80px"></textarea></div><div class="field full"><label>Projects & achievements (one per line)</label><textarea id="rsProj" style="min-height:70px"></textarea></div></div>${btn("T2.resume()","Create resume")}${OUT}`});
+
+/* ---------- Career guidance ---------- */
+const CAREER={
+ "10":{any:[["Intermediate / 11-12","Choose Science (MPC/BiPC), Commerce or Arts based on your interest",""],["Polytechnic diploma","3-year engineering diploma, direct entry to 2nd year B.Tech later","State polytechnic entrance (e.g. POLYCET)"],["ITI trades","Electrician, fitter, welder, COPA and more; quick path to jobs","State ITI admissions"],["Apprenticeships","Earn while you learn","Apprenticeship India portal"]]},
+ "12-pcm":{any:[["B.Tech / B.E.","Engineering in many branches","JEE Main, JEE Advanced, state CETs"],["B.Arch","Architecture","NATA, JEE Main Paper 2"],["B.Sc (Maths, Physics, Computer Science)","Pure science and data careers","CUET-UG, university tests"],["Defence (officer entry)","Army, Navy, Air Force through NDA","NDA exam (UPSC)"],["Aviation / merchant navy","Pilot training, marine courses","DGCA norms, IMU-CET"]]},
+ "12-pcb":{any:[["MBBS / BDS / AYUSH","Medicine and dentistry","NEET-UG"],["B.Sc Nursing / allied health","Hospital and clinic careers","State and college entrance, NEET for some"],["B.Pharm / Pharm.D","Pharmacy","State CETs, university entrance"],["Veterinary & agriculture","B.V.Sc, B.Sc Agriculture","NEET-UG (veterinary), ICAR/CUET (agriculture)"],["B.Sc Biotech / Life sciences","Research and lab careers","CUET-UG, university tests"]]},
+ "12-com":{any:[["B.Com / BBA / BMS","Business and finance degrees","CUET-UG, university tests"],["Chartered Accountancy (CA)","Professional course","ICAI Foundation"],["Company Secretary (CS)","Corporate law and compliance","ICSI CSEET"],["Cost & Management Accountancy (CMA)","Costing and finance","ICMAI Foundation"],["Law (integrated BBA/BA LLB)","Legal careers","CLAT, AILET, other law entrances"]]},
+ "12-arts":{any:[["BA (many subjects)","Humanities, languages, social sciences","CUET-UG, university tests"],["Law (BA LLB)","Legal careers","CLAT, AILET"],["Journalism / mass communication","Media careers","University and institute tests"],["Design (B.Des)","Product, fashion, communication design","UCEED, NID DAT, NIFT"],["Teaching (ITEP / B.Ed later)","School teaching","NCET, then CTET / state TET"]]},
+ "grad":{any:[["Civil services (IAS, IPS, IFS and more)","Top administrative careers","UPSC Civil Services Exam"],["SSC and Banking jobs","Central government and bank jobs","SSC CGL, IBPS, SBI exams"],["MBA / PGDM","Management","CAT, XAT, MAT, state tests"],["Post-graduation (M.A., M.Sc., M.Com)","Specialise further","CUET-PG, university tests"],["Teaching","School and college teaching","B.Ed, CTET / state TET, NET"]],
+  pcm:[["M.Tech / research","Engineering specialisation","GATE"]],pcb:[["Medical PG and research","Specialisation","NEET-PG, CSIR-NET"]],com:[["CA / CS / CMA","Professional finance qualifications","ICAI / ICSI / ICMAI"]],arts:[["Law (LL.B.)","Three-year law degree after graduation","CLAT-PG, university tests"]]}
+};
+T2.career=()=>{const lv=$("crLevel").value,st=$("crStream").value;let items=[];
+ if(lv==="10")items=CAREER["10"].any;else if(lv==="12")items=CAREER["12-"+st].any;else items=CAREER.grad.any.concat(CAREER.grad[st]||[]);
+ out2(items.map(i=>`<div class="item"><h4>${esc(i[0])}</h4><p>${esc(i[1])}</p>${i[2]?`<p><span class="pill">Entry</span>${esc(i[2])}</p>`:""}</div>`).join("")+`<p class="note">General guidance only. Exams, dates and eligibility change; confirm each on its official website. Free counselling and job information: ${lk("https://www.ncs.gov.in/","National Career Service")}.</p>`)};
+T2.careerToggle=()=>{$("crStreamBox").style.display=$("crLevel").value==="10"?"none":""};
+reg("career",{icon:"🧭",title:"Career Guidance",desc:"Pick your education level and stream to see common career paths and the entrance exams for them.",kw:"career guidance counselling stream after 10th 12th degree exam neet jee upsc",
+ init:()=>T2.careerToggle(),
+ html:`<div class="fields"><div class="field"><label>Your current level</label>${sel("crLevel",[["10","Completed 10th"],["12","Completed 12th"],["grad","Graduate"]],'onchange="T2.careerToggle()"')}</div><div class="field" id="crStreamBox"><label>Stream</label>${sel("crStream",[["pcm","Science (Maths)"],["pcb","Science (Biology)"],["com","Commerce"],["arts","Arts / Humanities"]])}</div></div>${btn("T2.career()","Show paths")}${OUT}`});
+
+/* ---------- Government & private jobs ---------- */
+const GOVJOBS=[
+ ["SSC (CGL, CHSL, MTS)","Central government posts in ministries and offices","grad/12/10","Staff Selection Commission: graduate (CGL), 12th (CHSL), 10th (MTS) levels","https://ssc.gov.in/","Central"],
+ ["UPSC","Civil services, engineering services and more","grad","Union Public Service Commission","https://upsc.gov.in/","Central"],
+ ["Railway Recruitment Boards","Railway technical and non-technical posts","grad/12/10","RRB notifications vary by level","https://www.rrbcdg.gov.in/","Railways"],
+ ["IBPS","Public-sector bank clerk and officer posts","grad","Institute of Banking Personnel Selection","https://www.ibps.in/","Banking"],
+ ["SBI Careers","State Bank of India openings","grad","Clerk, PO and specialist posts","https://sbi.co.in/web/careers","Banking"],
+ ["Indian Army","Soldier and officer entry","12/10/grad","Official Army recruitment portal","https://joinindianarmy.nic.in/","Defence"],
+ ["Indian Navy","Sailor and officer entry","12/10/grad","Official Navy recruitment portal","https://www.joinindiannavy.gov.in/","Defence"],
+ ["India Post GDS","Gramin Dak Sevak posts","10","Post office jobs for 10th pass","https://indiapostgdsonline.gov.in/","Postal"],
+ ["CTET (teacher eligibility)","Eligibility test for central school teaching","grad/12","Central Teacher Eligibility Test","https://ctet.nic.in/","Teaching"],
+ ["APPSC","Andhra Pradesh state government posts","grad/12/10","State Public Service Commission (check your own state's PSC too)","https://psc.ap.gov.in/","State"],
+ ["National Career Service","Government and private vacancies in one place","grad/12/10","Free registration and job matching","https://www.ncs.gov.in/","Portal"],
+ ["Employment News","Weekly government job notifications","grad/12/10","Official government publication","https://www.employmentnews.gov.in/","Portal"]];
+T2.govjobs=()=>{const q=$("gjQ").value.trim().toLowerCase(),lv=$("gjLevel").value,ct=$("gjCat").value;
+ const r=GOVJOBS.filter(j=>(lv==="any"||j[2].split("/").includes(lv))&&(ct==="any"||j[5]===ct)&&(!q||(j.join(" ")).toLowerCase().includes(q)));
+ out2(r.length?r.map(j=>`<div class="item"><h4>${esc(j[0])}</h4><p>${esc(j[1])}</p><p><span class="pill">${esc(j[5])}</span>${esc(j[3])}</p><p>${lk(j[4],"Official website")}</p></div>`).join("")+`<p class="note">Check the official notification for eligibility, age limits, dates and fees. Never pay anyone for a "guaranteed" government job.</p>`:`<div class="notice">No match. Try "Any" in the filters.</div>`)};
+reg("govjobs",{icon:"🏛️",title:"Government Job Finder",desc:"Filter by qualification and type to find the official recruitment websites.",kw:"government job sarkari ssc upsc railway bank army navy police teacher vacancy",
+ html:`<div class="fields"><div class="field"><label>Your qualification</label>${sel("gjLevel",[["any","Any"],["10","10th pass"],["12","12th pass"],["grad","Graduate"]])}</div><div class="field"><label>Type</label>${sel("gjCat",["any","Central","Railways","Banking","Defence","Postal","Teaching","State","Portal"].map(x=>[x,x==="any"?"Any":x]))}</div><div class="field full"><label>Search word (optional)</label><input id="gjQ" placeholder="e.g. bank, railway"></div></div>${btn("T2.govjobs()","Find jobs")}${OUT}`});
+
+const PRIV=[
+ ["National Career Service","Free government-run portal with private and public vacancies","jobs internships","https://www.ncs.gov.in/"],
+ ["Internshala","Internships and fresher jobs","internships freshers","https://internshala.com/"],
+ ["PM Internship Scheme","Government-backed internships with companies","internships freshers","https://pminternship.mca.gov.in/"],
+ ["Apprenticeship India","Apprenticeships with stipend","internships freshers","https://www.apprenticeshipindia.gov.in/"],
+ ["LinkedIn Jobs","Professional network and job search","jobs freshers","https://www.linkedin.com/jobs/"],
+ ["Naukri","Large Indian job board","jobs freshers","https://www.naukri.com/"],
+ ["Indeed India","Job search across companies","jobs freshers","https://in.indeed.com/"],
+ ["Skill India Digital","Free skill courses and certificates","skills freshers","https://www.skillindiadigital.gov.in/"]];
+T2.privjobs=()=>{const t=$("pjType").value;const r=PRIV.filter(p=>t==="all"||p[2].includes(t));
+ out2(r.map(p=>`<div class="item"><h4>${esc(p[0])}</h4><p>${esc(p[1])}</p><p>${lk(p[3],"Open website")}</p></div>`).join("")+`<div class="notice"><strong>Stay safe:</strong> a genuine employer never asks you to pay for a job, interview or "registration". Do not share OTPs, bank details or Aadhaar copies before you have verified the company.</div><ul class="info-list"><li>Keep your resume to one page and update it for each role.</li><li>Check the company website and reviews before applying.</li><li>Prepare a 30-second introduction about yourself.</li></ul>`)};
+reg("privjobs",{icon:"🧑‍💻",title:"Private Jobs & Internships",desc:"Trusted portals for jobs, internships and apprenticeships, plus safety tips.",kw:"private job internship fresher apprenticeship naukri linkedin internshala",
+ html:`<div class="fields"><div class="field"><label>I am looking for</label>${sel("pjType",[["all","Everything"],["jobs","Jobs"],["internships","Internships and apprenticeships"],["freshers","Fresher opportunities"],["skills","Free skill courses"]])}</div></div>${btn("T2.privjobs()","Show portals")}${OUT}`});
+
+/* ---------- Government schemes ---------- */
+const SCHEMES=[
+ ["PM-KISAN","farmer","Income support for eligible farmer families","https://pmkisan.gov.in/"],
+ ["PM Fasal Bima Yojana","farmer","Crop insurance against losses","https://pmfby.gov.in/"],
+ ["Soil Health Card","farmer","Soil testing and nutrient advice","https://soilhealth.dac.gov.in/"],
+ ["e-NAM","farmer","Online market for agricultural produce","https://enam.gov.in/"],
+ ["PM-KUSUM","farmer","Solar pumps and solar power for farms","https://pmkusum.mnre.gov.in/"],
+ ["PM Krishi Sinchayee Yojana","farmer","Irrigation support (more crop per drop)","https://pmksy.gov.in/"],
+ ["Agriculture Infrastructure Fund","farmer","Loans for farm and post-harvest infrastructure","https://agriinfra.dac.gov.in/"],
+ ["National Scholarship Portal","student","Central and state scholarships in one portal","https://scholarships.gov.in/"],
+ ["Skill India Digital","student job","Free skill training and certificates","https://www.skillindiadigital.gov.in/"],
+ ["PM Internship Scheme","student job","Internships with companies","https://pminternship.mca.gov.in/"],
+ ["National Career Service","job","Job matching and career help","https://www.ncs.gov.in/"],
+ ["PM Mudra Yojana","business woman","Collateral-free small business loans","https://www.mudra.org.in/"],
+ ["Stand-Up India","business woman","Loans for women and SC/ST entrepreneurs","https://www.standupmitra.in/"],
+ ["PM Vishwakarma","business","Support for traditional artisans and craftspeople","https://pmvishwakarma.gov.in/"],
+ ["PM SVANidhi","business","Working-capital loans for street vendors","https://pmsvanidhi.mohua.gov.in/"],
+ ["Ayushman Bharat PM-JAY","health family","Health cover for eligible families","https://pmjay.gov.in/"],
+ ["Jan Aushadhi","health senior","Low-cost generic medicines","https://janaushadhi.gov.in/"],
+ ["PM Matru Vandana Yojana","woman health","Maternity benefit for eligible women","https://pmmvy.wcd.gov.in/"],
+ ["PM Awas Yojana (Gramin)","housing family","Support for rural housing","https://pmayg.nic.in/"],
+ ["PM Awas Yojana (Urban)","housing family","Support for urban housing","https://pmay-urban.gov.in/"],
+ ["PM Ujjwala Yojana","family woman","LPG connections for eligible households","https://www.pmuy.gov.in/"],
+ ["PM Jan Dhan Yojana","family","Basic bank account with insurance benefits","https://pmjdy.gov.in/"],
+ ["Jan Suraksha schemes","family senior","Low-cost accident and life insurance, Atal Pension Yojana","https://www.jansuraksha.gov.in/"],
+ ["Sukanya Samriddhi (India Post)","woman family","Savings scheme for a girl child","https://www.indiapost.gov.in/"],
+ ["Senior Citizens Savings Scheme","senior","Savings scheme for people aged 60 and above (post office/banks)","https://www.indiapost.gov.in/"]];
+T2.schemesRun=(fixed)=>{const c=fixed||$("scCat").value;const r=SCHEMES.filter(s=>c==="all"||s[1].split(" ").includes(c));
+ out2(r.map(s=>`<div class="item"><h4>${esc(s[0])}</h4><p>${esc(s[2])}</p><p>${lk(s[3],"Official website")}</p></div>`).join("")+`<p class="note">Benefits, eligibility and dates change and differ by state. Confirm on the official site, or search every scheme on ${lk("https://www.myscheme.gov.in/","myScheme")}. Never pay an agent to apply.</p>`)};
+T2.schemes=()=>T2.schemesRun();
+reg("schemes",{icon:"📜",title:"Government Scheme Guide",desc:"Choose who you are to see well-known central schemes with their official websites.",kw:"scheme yojana government benefit subsidy pm kisan ayushman awas mudra pension",
+ html:`<div class="fields"><div class="field"><label>This is for a</label>${sel("scCat",[["all","All schemes"],["farmer","Farmer"],["student","Student"],["job","Job seeker"],["business","Business owner / artisan"],["woman","Woman"],["health","Health"],["housing","Housing"],["family","Family"],["senior","Senior citizen"]])}</div></div>${btn("T2.schemes()","Show schemes")}${OUT}`});
+reg("farmschemes",{icon:"🚜",title:"Government Farmer Schemes",desc:"Central schemes for farmers with their official websites.",kw:"farmer scheme pm kisan crop insurance soil health enam kusum irrigation",
+ init:()=>T2.schemesRun("farmer"),html:`${OUT}`});
+
+/* ===== Additional free tools (part B) ===== */
+
+/* ---------- Guided service checklists ---------- */
+const GUIDES={
+ aadhaar:{title:"Aadhaar Services",icon:"🪪",desc:"Step-by-step help for common Aadhaar tasks, with the official links.",kw:"aadhaar uidai update address download e-aadhaar vid biometric lock mobile",
+  svc:{
+   "Download e-Aadhaar":{steps:["Open the myAadhaar portal.","Choose Download Aadhaar.","Enter your Aadhaar number, VID or Enrolment ID.","Enter the OTP sent to your registered mobile number.","Download the PDF. Its password is the first four letters of your name in capitals followed by your birth year (YYYY)."],docs:["Mobile number registered with Aadhaar"],link:["https://myaadhaar.uidai.gov.in/","myAadhaar portal"]},
+   "Update address, name or date of birth":{steps:["Log in to myAadhaar with your Aadhaar number and OTP.","Choose the update option for the detail you want to change.","Upload the supporting document and submit.","Note the Update Request Number (URN) and track it on the portal.","Some changes (such as biometrics) need a visit to an Aadhaar Seva Kendra."],docs:["Registered mobile number","A valid proof of identity or address from the official list on the UIDAI site"],link:["https://myaadhaar.uidai.gov.in/","myAadhaar portal"],warn:"Fees and free-update periods change. Check the current rules on the UIDAI website."},
+   "Update mobile number or biometrics":{steps:["Find your nearest Aadhaar Seva Kendra or enrolment centre on the UIDAI website.","Visit with your Aadhaar and fill the correction form.","Give your biometrics and mobile number.","Keep the acknowledgement slip."],docs:["Aadhaar number","Original documents if details are also changing"],link:["https://uidai.gov.in/","UIDAI website"]},
+   "Lock biometrics or generate a VID":{steps:["Log in to myAadhaar with OTP.","Choose Lock/Unlock Biometrics or Generate VID.","Follow the on-screen steps and confirm."],docs:["Registered mobile number"],link:["https://myaadhaar.uidai.gov.in/","myAadhaar portal"]}
+  },warn:"Never share your Aadhaar OTP, and never enter Aadhaar details on look-alike websites. UIDAI will not ask for your OTP by phone."},
+ pan:{title:"PAN Services",icon:"💳",desc:"Guide to getting, correcting and linking your PAN, with official links.",kw:"pan card apply new correction link aadhaar e-pan income tax",
+  svc:{
+   "Apply for a new PAN":{steps:["If you have an Aadhaar linked to your mobile, try the instant e-PAN option on the Income Tax e-filing portal.","Otherwise apply for a new PAN (Form 49A for Indian citizens) through an authorised provider such as Protean (NSDL) or UTIITSL.","Fill the form, upload documents and pay the fee.","Note the acknowledgement number and track the status."],docs:["Proof of identity","Proof of address","Proof of date of birth","Passport-size photograph and signature where asked"],link:["https://www.incometax.gov.in/","Income Tax e-filing portal"],link2:["https://www.pan.utiitsl.com/","UTIITSL"]},
+   "Link PAN with Aadhaar":{steps:["Log in to the Income Tax e-filing portal (register with your PAN if needed).","Open Link Aadhaar from the quick links.","Enter your PAN and Aadhaar number, check that the name matches and submit.","Validate with the OTP if asked and check the status."],docs:["PAN","Aadhaar number","Mobile number linked with Aadhaar"],link:["https://www.incometax.gov.in/","Income Tax e-filing portal"],warn:"Unlinked PAN can become inoperative and a fee may apply. Check the portal for current rules."},
+   "Correct details or reprint PAN":{steps:["Open your PAN provider's 'Changes or correction in PAN data' service.","Enter your PAN and the details to correct.","Upload supporting documents and pay the fee.","Track the request using the acknowledgement number."],docs:["Existing PAN","Document supporting the correction"],link:["https://www.pan.utiitsl.com/","UTIITSL"],link2:["https://www.incometax.gov.in/","Income Tax e-filing portal"]},
+   "Verify a PAN":{steps:["Open the Income Tax e-filing portal.","Choose Verify Your PAN under quick links.","Enter the PAN, name and date of birth and check the result."],docs:["PAN","Name and date of birth"],link:["https://www.incometax.gov.in/","Income Tax e-filing portal"]}
+  },warn:"Apply only through official or authorised sites. Be careful of agents who charge extra or ask for your OTPs."},
+ passport:{title:"Passport Seva",icon:"🛂",desc:"Passport application steps and document checklist, with the official link.",kw:"passport apply renew reissue appointment police verification pcc",
+  svc:{
+   "Apply for a fresh passport":{steps:["Register and log in on the Passport Seva portal.","Choose Apply for Fresh Passport / Re-issue and fill the e-form.","Pay the fee online and book an appointment at a Passport Seva Kendra.","Visit on the appointment date with the printed receipt and original documents.","Police verification may follow. Track the status with your file number."],docs:["Proof of address (for example Aadhaar, a recent utility bill or a bank passbook)","Proof of date of birth (a birth certificate is accepted in all cases; check the official list)","Existing passport if any","Appointment receipt"],link:["https://www.passportindia.gov.in/","Passport Seva portal"]},
+   "Renew or re-issue a passport":{steps:["Log in to the Passport Seva portal and choose Re-issue of Passport.","Fill the form, pay the fee and book an appointment.","Take the old passport and photocopies of its first and last pages to the appointment."],docs:["Old passport","Proof of address if it has changed","Appointment receipt"],link:["https://www.passportindia.gov.in/","Passport Seva portal"]},
+   "Track an application":{steps:["Open the Passport Seva portal.","Choose Track Application Status.","Enter your file number and date of birth."],docs:["File number from your receipt"],link:["https://www.passportindia.gov.in/","Passport Seva portal"]},
+   "Police Clearance Certificate":{steps:["Log in to the Passport Seva portal.","Choose Apply for Police Clearance Certificate and fill the form.","Pay, book an appointment and attend with your passport."],docs:["Passport","Appointment receipt"],link:["https://www.passportindia.gov.in/","Passport Seva portal"]}
+  },warn:"Fees, documents and processing times change. Use only the official portal and check the current list of documents."}
+};
+T2.guide=k=>{const g=GUIDES[k],s=g.svc[$("gdSvc").value];
+ out2(`<div class="item"><h4>${esc($("gdSvc").value)}</h4><p><strong>Steps</strong></p><ol class="steps">${s.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p><strong>Keep ready</strong></p><ul class="info-list">${s.docs.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p>${lk(s.link[0],"Open "+s.link[1])}${s.link2?" · "+lk(s.link2[0],s.link2[1]):""}</p></div>${s.warn?`<div class="notice">${esc(s.warn)}</div>`:""}<div class="notice" style="margin-top:10px"><strong>Stay safe:</strong> ${esc(g.warn)}</div><p class="note">This is general guidance and SmartSeva India is not a government site. Always confirm details on the official website.</p>`)};
+Object.keys(GUIDES).forEach(k=>{const g=GUIDES[k];reg(k,{icon:g.icon,title:g.title,desc:g.desc,kw:g.kw,html:`<div class="fields"><div class="field full"><label>What do you want to do?</label>${sel("gdSvc",Object.keys(g.svc))}</div></div>${btn(`T2.guide('${k}')`,"Show steps")}${OUT}`})});
+
+/* ---------- Crop information ---------- */
+const CROPS=[
+ ["Rice (paddy)","Kharif","Jun–Jul (nursery), transplant Jul","Oct–Nov","100–150 days","High","Clay or clay loam"],
+ ["Wheat","Rabi","Oct–Dec","Mar–Apr","110–140 days","Moderate (several irrigations)","Loam or clay loam"],
+ ["Maize","Kharif","Jun–Jul (also Rabi)","Sep–Oct","90–120 days","Moderate","Well-drained loam"],
+ ["Cotton","Kharif","Apr–Jun","Oct–Jan (pickings)","150–180 days","Moderate","Deep black soil"],
+ ["Sugarcane","Year-round","Feb–Mar (spring planting)","10–18 months after planting","10–18 months","High","Deep loam"],
+ ["Groundnut","Kharif","Jun–Jul","Oct","100–130 days","Low to moderate","Sandy loam"],
+ ["Soybean","Kharif","Jun–Jul","Sep–Oct","90–110 days","Moderate","Well-drained loam"],
+ ["Tur (pigeon pea)","Kharif","Jun–Jul","Dec–Jan","150–180 days","Low","Well-drained loam or black soil"],
+ ["Green gram (moong)","Kharif","Jun–Jul (or Mar–Apr in Zaid)","60–75 days after sowing","60–75 days","Low","Loam"],
+ ["Bajra (pearl millet)","Kharif","Jun–Jul","Sep–Oct","70–90 days","Low","Sandy loam"],
+ ["Jowar (sorghum)","Kharif","Jun–Jul (Kharif) or Sep–Oct (Rabi)","Oct or Feb","100–120 days","Low","Well-drained loam or black soil"],
+ ["Mustard","Rabi","Oct–Nov","Feb–Mar","110–140 days","Low","Loam"],
+ ["Chickpea (gram)","Rabi","Oct–Nov","Feb–Mar","95–120 days","Low","Sandy loam or loam"],
+ ["Potato","Rabi","Oct–Nov","Jan–Mar","75–120 days","Moderate","Sandy loam"],
+ ["Onion","Rabi","Nurseries Oct–Nov, transplant Dec","Mar–May","120–150 days","Moderate","Loam"],
+ ["Tomato","Year-round","Depends on region and variety","60–90 days after transplanting","90–140 days","Moderate","Well-drained loam"],
+ ["Watermelon","Zaid","Feb–Mar","May–Jun","80–100 days","Moderate","Sandy loam"]];
+T2.crops=()=>{const s=$("crSeason").value,q=$("crQ").value.trim().toLowerCase();
+ const r=CROPS.filter(c=>(s==="all"||c[1]===s||c[2].includes(s))&&(!q||c.join(" ").toLowerCase().includes(q)));
+ out2(r.length?`<div style="overflow-x:auto"><table class="tbl"><tr><th>Crop</th><th>Season</th><th>Sowing</th><th>Harvest</th><th>Duration</th><th>Water</th><th>Soil</th></tr>${r.map(c=>`<tr>${c.map((x,i)=>i?`<td>${esc(x)}</td>`:`<th>${esc(x)}</th>`).join("")}</tr>`).join("")}</table></div><p class="note"><strong>Kharif:</strong> monsoon crops (Jun–Oct). <strong>Rabi:</strong> winter crops (Oct–Mar). <strong>Zaid:</strong> summer crops (Mar–Jun). These are general guide values. Dates, varieties and water needs vary by state and weather, so confirm with your local Krishi Vigyan Kendra or agriculture office (${lk("https://icar.org.in/","ICAR")}, ${lk("https://agricoop.nic.in/","Dept. of Agriculture")}).</p>`:'<div class="notice">No crop matches. Try another season or word.</div>')};
+reg("crops",{icon:"🌱",title:"Crop Information",desc:"Season, sowing time, duration, water and soil needs for common Indian crops.",kw:"crop kharif rabi zaid sowing harvest paddy wheat cotton soil water farming season",
+ init:()=>T2.crops(),html:`<div class="fields"><div class="field"><label>Season</label>${sel("crSeason",[["all","All seasons"],["Kharif","Kharif (monsoon)"],["Rabi","Rabi (winter)"],["Zaid","Zaid (summer)"],["Year-round","Year-round"]],'onchange="T2.crops()"')}</div><div class="field"><label>Search crop</label><input id="crQ" placeholder="e.g. wheat" oninput="T2.crops()"></div></div>${OUT}`});
+
+/* ---------- Weather and farming help (live, Open-Meteo) ---------- */
+T2.weather=async()=>{const name=$("wxCity").value.trim();if(!name)return out2("⚠️ Enter your town or city.");
+ out2("Fetching the forecast…");
+ try{
+  const g=await (await fetch("https://geocoding-api.open-meteo.com/v1/search?name="+encodeURIComponent(name)+"&count=10&language=en&format=json")).json();
+  const hit=(g.results||[]).find(r=>r.country_code==="IN")||(g.results||[])[0];if(!hit)return out2('<div class="notice">Place not found. Try a nearby town or add the district name.</div>');
+  const f=await (await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${hit.latitude}&longitude=${hit.longitude}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max&timezone=auto&forecast_days=7`)).json();
+  const d=f.daily,rows=d.time.map((t,i)=>{const mx=d.temperature_2m_max[i],mn=d.temperature_2m_min[i],rain=d.precipitation_sum[i],pr=d.precipitation_probability_max[i],w=d.wind_speed_10m_max[i];
+   let tip="Good day for field work.";
+   if(rain>=5||pr>=60)tip="Rain likely: avoid spraying and fertiliser; check drainage; hold irrigation.";
+   else if(mx>=38)tip="Very hot: irrigate early morning or evening; mulch; avoid midday work.";
+   else if(mn<=8)tip="Cold night: protect nurseries and young plants from frost.";
+   else if(w>=30)tip="Windy: avoid pesticide spraying; support tall crops.";
+   const day=new Date(t+"T00:00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"});
+   return `<tr><th>${day}</th><td>${Math.round(mn)}° / ${Math.round(mx)}°C</td><td>${rain} mm (${pr??"–"}%)</td><td>${Math.round(w)} km/h</td><td>${tip}</td></tr>`}).join("");
+  const total=d.precipitation_sum.reduce((a,b)=>a+(b||0),0);
+  out2(`<div class="swp-metric">${esc(hit.name)}${hit.admin1?", "+esc(hit.admin1):""}: about ${total.toFixed(1)} mm of rain expected in the next 7 days.</div><div style="overflow-x:auto"><table class="tbl"><tr><th>Day</th><th>Min / Max</th><th>Rain (chance)</th><th>Wind</th><th>Farming tip</th></tr>${rows}</table></div><p class="note">Forecast data by ${lk("https://open-meteo.com/","Open-Meteo.com")}. Tips are general. For official warnings, see ${lk("https://mausam.imd.gov.in/","India Meteorological Department")}.</p>`);
+ }catch(e){out2('<div class="notice">Could not load the forecast. Check your internet connection and try again. You can also see official weather at '+lk("https://mausam.imd.gov.in/","IMD")+".</div>")}};
+reg("weather",{icon:"⛅",title:"Weather & Farming Help",desc:"7-day forecast for your town with simple farming tips for each day.",kw:"weather rain forecast temperature farming irrigation spraying",
+ html:`<div class="fields"><div class="field full"><label>Your town or city</label><input id="wxCity" placeholder="e.g. Guntur" onkeydown="if(event.key==='Enter')T2.weather()"></div></div>${btn("T2.weather()","Get forecast")}${OUT}`});
+
+/* ---------- PDF tools & Image to PDF (all in the browser, using pdf-lib) ---------- */
+let pdfLibP=null;
+const loadPdfLib=()=>window.PDFLib?Promise.resolve():(pdfLibP||(pdfLibP=new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js";s.onload=ok;s.onerror=()=>{pdfLibP=null;no(new Error("Could not load the PDF library. Check your internet connection."))};document.head.appendChild(s)})));
+const dl=(bytes,name,type="application/pdf")=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([bytes],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+const kb=n=>n>1048576?(n/1048576).toFixed(1)+" MB":Math.max(1,Math.round(n/1024))+" KB";
+T2.files={pdf:[],img:[]};
+T2.flist=kind=>{const a=T2.files[kind],box=$(kind+"List");if(!box)return;box.innerHTML=a.length?a.map((f,i)=>`<li><span>${i+1}. ${esc(f.name)} · ${kb(f.size)}</span><span><button onclick="T2.mv('${kind}',${i},-1)" aria-label="Move up">↑</button> <button onclick="T2.mv('${kind}',${i},1)" aria-label="Move down">↓</button> <button onclick="T2.rm('${kind}',${i})" aria-label="Remove">✕</button></span></li>`).join(""):"";};
+T2.add=(kind,inp)=>{T2.files[kind].push(...inp.files);inp.value="";T2.flist(kind)};
+T2.mv=(k,i,d)=>{const a=T2.files[k],j=i+d;if(j<0||j>=a.length)return;[a[i],a[j]]=[a[j],a[i]];T2.flist(k)};
+T2.rm=(k,i)=>{T2.files[k].splice(i,1);T2.flist(k)};
+const busy=m=>out2(`<div class="notice">${m}</div>`);
+T2.merge=async()=>{const a=T2.files.pdf;if(a.length<2)return busy("Add at least two PDF files to merge.");busy("Merging…");
+ try{await loadPdfLib();const {PDFDocument}=PDFLib,m=await PDFDocument.create();
+  for(const f of a){const d=await PDFDocument.load(await f.arrayBuffer(),{ignoreEncryption:false});const p=await m.copyPages(d,d.getPageIndices());p.forEach(x=>m.addPage(x))}
+  const bytes=await m.save();dl(bytes,"merged.pdf");out2(`<div class="swp-metric">Done. Merged ${a.length} files into one PDF (${m.getPageCount()} pages, ${kb(bytes.length)}). Your download has started.</div>`)}
+ catch(e){busy("⚠️ "+esc(e.message||"Could not merge. A file may be password-protected or damaged."))}};
+const parseRange=(t,max)=>{const set=[];t.split(",").map(x=>x.trim()).filter(Boolean).forEach(p=>{const m=p.match(/^(\d+)(?:\s*-\s*(\d+))?$/);if(!m)throw Error('Use a format like "1-3, 5".');let a=+m[1],b=m[2]?+m[2]:a;if(a<1||b<a||b>max)throw Error(`Pages must be between 1 and ${max}.`);for(let i=a;i<=b;i++)set.push(i-1)});if(!set.length)throw Error("Enter the pages to keep.");return set};
+T2.extract=async()=>{const f=T2.files.pdf[0];if(!f)return busy("Add a PDF file first.");busy("Working…");
+ try{await loadPdfLib();const {PDFDocument}=PDFLib,d=await PDFDocument.load(await f.arrayBuffer()),idx=parseRange($("pdRange").value,d.getPageCount()),n=await PDFDocument.create(),p=await n.copyPages(d,idx);p.forEach(x=>n.addPage(x));
+  const bytes=await n.save();dl(bytes,"extracted-pages.pdf");out2(`<div class="swp-metric">Done. Kept ${idx.length} page${idx.length>1?"s":""} of ${d.getPageCount()}. Your download has started.</div>`)}
+ catch(e){busy("⚠️ "+esc(e.message))}};
+reg("pdftools",{icon:"🗂️",title:"PDF Tools",desc:"Merge PDFs or keep only selected pages. Files stay on your device.",kw:"pdf merge combine split extract pages join document",
+ html:`<div class="drop"><label><strong>Choose PDF files</strong></label><br><input type="file" accept="application/pdf" multiple onchange="T2.add('pdf',this)"><ul class="flist" id="pdfList"></ul></div><div class="actions"><button class="btn" onclick="T2.merge()">Merge all (in this order)</button></div><div class="fields"><div class="field"><label>Or keep only these pages of the first file</label><input id="pdRange" placeholder="e.g. 1-3, 5"></div></div><div class="actions"><button class="btn secondary" onclick="T2.extract()">Extract pages</button></div>${OUT}<p class="note">Everything runs in your browser; nothing is uploaded. Password-protected PDFs cannot be processed.</p>`,
+ init:()=>{T2.files.pdf=[]}});
+const toPng=f=>new Promise((ok,no)=>{const u=URL.createObjectURL(f),i=new Image();i.onload=()=>{const c=document.createElement("canvas");c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext("2d").drawImage(i,0,0);c.toBlob(b=>{URL.revokeObjectURL(u);b.arrayBuffer().then(ok)},"image/png")};i.onerror=()=>{URL.revokeObjectURL(u);no(new Error("Could not read "+f.name))};i.src=u});
+T2.img2pdf=async()=>{const a=T2.files.img;if(!a.length)return busy("Add at least one image.");busy("Creating PDF…");
+ try{await loadPdfLib();const {PDFDocument}=PDFLib,doc=await PDFDocument.create(),size=$("ipSize").value,mg=$("ipMargin").value==="yes"?24:0;
+  for(const f of a){let img;const t=f.type;if(t==="image/jpeg")img=await doc.embedJpg(await f.arrayBuffer());else if(t==="image/png")img=await doc.embedPng(await f.arrayBuffer());else img=await doc.embedPng(await toPng(f));
+   let pw,ph;if(size==="a4"){pw=595.28;ph=841.89}else{pw=img.width+mg*2;ph=img.height+mg*2}
+   const page=doc.addPage([pw,ph]),s=Math.min((pw-mg*2)/img.width,(ph-mg*2)/img.height),w=img.width*s,h=img.height*s;page.drawImage(img,{x:(pw-w)/2,y:(ph-h)/2,width:w,height:h})}
+  const bytes=await doc.save();dl(bytes,"images.pdf");out2(`<div class="swp-metric">Done. ${a.length} image${a.length>1?"s":""} → ${doc.getPageCount()}-page PDF (${kb(bytes.length)}). Your download has started.</div>`)}
+ catch(e){busy("⚠️ "+esc(e.message))}};
+reg("img2pdf",{icon:"🖼️",title:"Image to PDF",desc:"Turn photos and scans (JPG, PNG, WebP) into one PDF. Files stay on your device.",kw:"image to pdf jpg png photo scan convert",
+ html:`<div class="drop"><label><strong>Choose images</strong></label><br><input type="file" accept="image/*" multiple onchange="T2.add('img',this)"><ul class="flist" id="imgList"></ul></div><div class="fields"><div class="field"><label>Page size</label>${sel("ipSize",[["a4","A4 page (image fitted)"],["fit","Same size as each image"]])}</div><div class="field"><label>Add a margin?</label>${sel("ipMargin",[["yes","Yes"],["no","No"]])}</div></div>${btn("T2.img2pdf()","Create PDF")}${OUT}<p class="note">Order follows the list above (use ↑ ↓). Nothing is uploaded.</p>`,
+ init:()=>{T2.files.img=[]}});
+
+/* SmartSeva India: AI tools removed; category tools remain independent. */
+
+</script>
+</body>
+</html>
 
