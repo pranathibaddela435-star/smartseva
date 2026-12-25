@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smartsevaindia.netlify.app/sitemap.xml
